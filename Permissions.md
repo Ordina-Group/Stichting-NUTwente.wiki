@@ -60,7 +60,7 @@ td
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Annonymous | View, Login, Create account | View & Submit | X | View & Submit | X | X | X | X | X | X | X
 Vrijwilliger | View, Login, Create account | View & Submit | View, Save & Update | View, Save & Update | View own | View & Edit | X | X | X | X | View & Edit
-Secretariaat | View, Login, Create account | View, Save, Update, Delete & Restore | View, Save, Update, Delete & Restore | View, Save, Update, Delete & Restore | View own & View Others | View & Edit | View & Edit | View & Edit | View & Edit | View & Edit | View, Edit, Delete & Restore
+Secretariaat | View, Login, Create account | View | View | View | View own & View Others | View  | View | View | View | View | View
 Coordinator | View, Login, Create account | View, Save, Update, Delete & Restore | View, Save, Update, Delete & Restore | View, Save, Update, Delete & Restore | View own & View Others | View & Edit | View & Edit | View & Edit | View & Edit | View & Edit | View, Edit, Delete & Restore
 
 
