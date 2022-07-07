@@ -1,4 +1,28 @@
-# Naming conventions.
+# Git project boards
+
+The current project board is split into 6 states:
+
+### 1. Backlog
+When potential ideas are brought forth they are placed here. These ideas will contain a general idea of what the change should be but wont contain specific tasks to do nor wil it contain a DoD.
+
+### 2. Being refined
+When an idea is being processed for a potential sprint item they will be moved here. During refinement these items will be asigned task and a DoD.
+
+### 3. Ready
+After an item has gone through refinement and has been asigned a DoD it will be moved here. these items are the ones that have a concrete way to test if they have been completed and can be picked up in a sprint.
+
+### 4. In sprint
+When an item has been picked up by a contributer it is moved here and asigned to a contributer. This way we know who is currently working on what issue.
+
+### 5. Done
+After the issue has gone through production it is placed here. This means that the contributer who is working on the issue feels like they have solved said issue and are ready for a peer/code review. If an item has passed the review and the nessesairy checks within github itself then it will be moved to the next state, if not they will be moved back to the previous one.
+
+### 6. In production
+All items here are currently in de live version of the application and have gone through the production process.
+
+
+
+# Branch Naming conventions.
 
 When making a new branch the syntax used should be:
 (Type of change)/(Name of branch)/(issue number) for example Feature/AddingAutomatedEmail/#511
