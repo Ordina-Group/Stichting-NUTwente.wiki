@@ -28,19 +28,25 @@ After the issue has gone through production it is placed here. This means that t
 
 All items here are currently in de live version of the application and have gone through the production process.
 
+# Issue Priority
 
+There currently are 1 types of priority:
+
+1. **Prio 1**
+Items need to be fixed immediately!
+2. **Prio 2** 
+Items should be picked up in the next sprint.
+3. **Prio 3**
+Items are items with normal priority.
+4. **Prio 4**
+Items are 'could haves', these are the ones that are fun ideas but not necessary
 
 # Branch Naming conventions.
 
 When making a new branch the syntax used should be:
 (Type of change)/(Name of branch)/(issue number) for example Feature/AddingAutomatedEmail/#511
 The types of changes used are:
-- Feature              For when new features are added.
-- Enhancement          For when and older functionality should be cleaned up
-- Bug                  For when a known bug is being adressed
-- Fix                  when a small fix had to be pushed through as soon as possible
-
-
-Enhancement for when 
-Bugs for when a known bug is being adressed
-Fix when a small fix had to be pushed through as soon as Fix when a small fix had to be pushed through as soon as possiblepossible
+- **Feature**         For when new features are added.
+- **Enhancement**     For when and older functionality should be cleaned up
+- **Bug**             For when a known bug is being adressed
+- **Fix**             For when a small fix had to be pushed through as soon as possible
