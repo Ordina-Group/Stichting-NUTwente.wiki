@@ -35,10 +35,12 @@ All items here are currently in de live version of the application and have gone
 When making a new branch the syntax used should be:
 (Type of change)/(Name of branch)/(issue number) for example Feature/AddingAutomatedEmail/#511
 The types of changes used are:
-- Feature
-- Bug
-- Fix
+- Feature              For when new features are added.
+- Enhancement          For when and older functionality should be cleaned up
+- Bug                  For when a known bug is being adressed
+- Fix                  when a small fix had to be pushed through as soon as possible
 
-Feature for when new features are added.
+
+Enhancement for when 
 Bugs for when a known bug is being adressed
-Fix when a small fix had to be pushed through as soon as possible
+Fix when a small fix had to be pushed through as soon as Fix when a small fix had to be pushed through as soon as possiblepossible
