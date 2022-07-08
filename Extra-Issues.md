@@ -5,3 +5,4 @@
 - Listview opdelen in pagina's (een limit zetten op het aantal list objects per pagina)
 - Toevoegen 'smart sort' bij de gastgezinnen (de mogelijkheid om te filteren op checkboxes uit het aanmeldings formulier)
 - Opschonen/herstructureren Project board
+- Afspraken maken voor het aanmaken van issues en deze opnemen in de Wiki
