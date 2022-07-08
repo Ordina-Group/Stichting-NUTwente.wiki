@@ -1,1 +1,2 @@
--  toevoegen van taalopties bij verschillende schermen (zie aanmelden vrijwilligers)
+- toevoegen van taalopties bij verschillende schermen (zie aanmelden vrijwilligers)
+- algemeen controle rondje VrijwilligerAanmelding
