@@ -6,3 +6,4 @@
 - Toevoegen 'smart sort' bij de gastgezinnen (de mogelijkheid om te filteren op checkboxes uit het aanmeldings formulier)
 - Opschonen/herstructureren Project board
 - Afspraken maken voor het aanmaken van issues en deze opnemen in de Wiki
+- Opschonen Intakeplanning Gastgezinnen (veel aanpassingen geweest en er zijn nog achterblijfselen van aanpassingen)
