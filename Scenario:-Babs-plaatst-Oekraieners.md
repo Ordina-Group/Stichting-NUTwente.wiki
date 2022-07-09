@@ -1,0 +1,3 @@
+Babs Alink matcht vluchtelingen en gastgezinnen en verzorgt de plaatsing.
+
+'s Avonds om zeven uur krijgt Babs Alink, coördinator huisvesting van Nutwente, een telefoontje: de Veiligheidsregio. Er komt vannacht een bus aan uit Lviv. De bus rijdt door naar Hengelo, alwaar de mensen voor de nacht een onderdak zullen krijgen. De Veiligheidsregio verwacht dat een man of vijftien uit deze bus morgen een plaatsing bij een gastgezin zal aanvragen. Een lijst met namen staat al op de e-mail. Morgen wordt een drukke dag...
