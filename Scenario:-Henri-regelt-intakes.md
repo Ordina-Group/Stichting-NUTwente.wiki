@@ -1,0 +1,1 @@
+Henri is vrijwilliger bij de groep Huisvesting van Nutwente. Hij coördineert de intakes. Hij zorgt ervoor dat aanmeldingen niet te lang blijven liggen en dat intakevrijwilligers op pad gaan om te spreken met nieuwe gastgezinnen.
