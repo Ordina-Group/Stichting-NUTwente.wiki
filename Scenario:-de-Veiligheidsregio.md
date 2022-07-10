@@ -1,0 +1,3 @@
+De Veiligheidsregio is in Nederland verantwoordelijk voor de eerste opvang. Soms staan Oekraïeners zonder enige aankondiging vooraf aan de deur bij een opvangcentrum waar op dat moment geen plaats is. Dat soort dingen dus. Vandaar dat de Veiligheidsregio dat coordineert.
+
+Als coördinator Huisvesting van Nutwente heeft Babs Alink geregeld contact met de Veiligheidsregio. Een keer per week stuurt Babs een overzicht naar de Veiligheidsregio met de huidige aantallen plaatsingen en beschikbare gastgezinnen, zodat de Veiligheidsregio het overzicht kan houden. Voor dat overzicht gaat ze naar het menu "Documenten" en drukt op de knop "Gastgezinnen per gemeente". Dit overzicht kan ze zo doorsturen naar de Veiligheidsregio.
