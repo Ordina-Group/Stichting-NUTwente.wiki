@@ -3,3 +3,4 @@
 2. [[Henri doet de intakeplanning|Scenario:-Henri-regelt-intakes]]
 3. [[Babs plaatst Oekraïeners|Scenario:-Babs-plaatst-Oekraieners]]
 4. [[Henk en Tonny maken kennis met de Nutwente-database|Scenario:-Nieuwe-buddies]]
+5. [[Babs informeert de Veiligheidsregio|Scenario:-de-Veiligheidsregio]]
