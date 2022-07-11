@@ -41,7 +41,7 @@ Items are items with normal priority.
 4. **Prio 4**
 Items are 'could haves', these are the ones that are fun ideas but not necessary
 
-# Branch Naming conventions.
+# Branch Naming conventions
 
 When making a new branch the syntax used should be:
 (Type of change)/(Name of branch)/(issue number) for example Feature/AddingAutomatedEmail/#511
