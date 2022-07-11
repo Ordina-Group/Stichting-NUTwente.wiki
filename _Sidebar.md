@@ -1,9 +1,10 @@
 ## Functioneel Ontwerp
 1. Persona's
    1. [[Henri Eijgenhuijsen|Henri-Eijgenhuijsen]]
-   1. [[Tonny te Marvelde|Tonny-te-Marvelde]]
-   2. [[Babs Alink|Babs-Alink]]
-1. Scenario's
+   2. [[Tonny te Marvelde|Tonny-te-Marvelde]]
+   3. [[Babs Alink|Babs-Alink]]
+   4. [[Tonny Nijland|Tonny-Nijland]]
+2. Scenario's
    1. [[Anja en Bert melden zich aan als gastgezin|Scenario:-Gastgezin-meldt-zich-aan]]
    2. [[Henri doet de intakeplanning|Scenario:-Henri-regelt-intakes]]
    3. [[Babs plaatst Oekraïeners|Scenario:-Babs-plaatst-Oekraieners]]
