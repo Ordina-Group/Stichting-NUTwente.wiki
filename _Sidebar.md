@@ -19,4 +19,4 @@
 ## Voortbrengingsproces
 1. [[Azure omgeving|Azure-omgeving]]
 2. [[Code Conventies|Code-Conventies]]
-3. [[Github Inrichting|Git]]
+3. [[Github Inrichting|GitHub]]
