@@ -1,6 +1,7 @@
 ## Functioneel Ontwerp
 1. Persona's
-   1. [[Babs Alink|Babs-Alink]]
+   1. [[HenriEijgenhuijsen|Henri-Eijgenhuijsen]]
+   2. [[Babs Alink|Babs-Alink]]
 1. Scenario's
    1. [[Anja en Bert melden zich aan als gastgezin|Scenario:-Gastgezin-meldt-zich-aan]]
    2. [[Henri doet de intakeplanning|Scenario:-Henri-regelt-intakes]]
