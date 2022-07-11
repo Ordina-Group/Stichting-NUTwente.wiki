@@ -1,4 +1,4 @@
-## Functioneel
+## Functioneel Ontwerp
 1. Persona's
    1. [[Babs Alink|Babs-Alink]]
 1. Scenario's
@@ -7,12 +7,13 @@
    3. [[Babs plaatst Oekraïeners|Scenario:-Babs-plaatst-Oekraieners]]
    4. [[Henk en Tonny maken kennis met de Nutwente-database|Scenario:-Nieuwe-buddies]]
    5. [[Babs informeert de Veiligheidsregio|Scenario:-de-Veiligheidsregio]]
-## Software
+## Software Ontwerp
 1. [[Autorisaties voor Azure-groepen|Permissions]]
 2. Stroomschema's
     * [[Statussen|Status-flow]]
     * [[Gebruikers|Userflow]]
-## Voortbrenging
+## Infrastructuur
+## Voortbrengingsproces
 1. [[Azure omgeving|Azure-omgeving]]
 2. [[Code Conventies|Code-Conventies]]
 3. [[Github Inrichting|Git]]
