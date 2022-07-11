@@ -7,3 +7,6 @@
 - Opschonen/herstructureren Project board
 - Afspraken maken voor het aanmaken van issues en deze opnemen in de Wiki
 - Opschonen Intakeplanning Gastgezinnen (veel aanpassingen geweest en er zijn nog achterblijfselen van aanpassingen)
+
+- Toevoegen adress vrijwillegers
+- verwijderen van ons uit de life vrijwillegers lijst
