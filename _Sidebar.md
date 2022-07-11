@@ -1,6 +1,7 @@
 ## Functioneel Ontwerp
 1. Persona's
    1. [[Henri Eijgenhuijsen|Henri-Eijgenhuijsen]]
+   1. [[Tonny te Marvelde|Tonny-te-Marvelde]]
    2. [[Babs Alink|Babs-Alink]]
 1. Scenario's
    1. [[Anja en Bert melden zich aan als gastgezin|Scenario:-Gastgezin-meldt-zich-aan]]
