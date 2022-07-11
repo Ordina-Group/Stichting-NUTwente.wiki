@@ -1,0 +1,5 @@
+Babs, 39 jaar, is een vrijwilliger die tussen twee banen in zit. Ze is opgeleid als agogisch werker en is manager van beroep. Ze is geboren in Ootmarsum in een gezin waar vader en moeder allebei in het onderwijs zaten. Babs is alleenstaand en heeft twee kinderen van 8 en 10. Ze woont nu in Almelo in een rustige wijk met veel kleine kinderen. Ze heeft zich spontaan aangemeld toen de oorlog met Oekraïne uitbrak om te helpen. Toen bleek dat ze uitstekend kan organiseren heeft ze het coördineren van de groep Huisvesting op zich genomen.
+
+Babs weet niets van computers, maar ze weet des te beter wat ze wil. Ze heeft ook geen belangstelling voor software. Het moet gewoon werken en anders laat ze het zitten. Babs is geïnteresseerd in mensen. Ze wil aandacht kunnen geven en mensen echt helpen. Linksom of rechtsom. En als het niet in de gebaande paden kan, dan maar eromheen. Maar intussen kan ze prima met computers overweg, als die maar wel de juiste dingen doen. Ze controleert dat dan ook zorgvuldig...
+
+In de Nutwente-database heeft Babs de rol van coördinator.
