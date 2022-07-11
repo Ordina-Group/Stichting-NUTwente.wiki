@@ -1,4 +1,4 @@
-# Git project boards
+# GitHub project board
 
 The current project board is split into 6 states:
 
