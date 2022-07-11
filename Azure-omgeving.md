@@ -1,9 +1,10 @@
-**Toegang:**
-* Krijg je via Michiel Hamers
+# Access
+To get access to the Azure Resource group, contact Michiel Hamers.
 
-**Services:**
+# Resources
+The Azure Resource group contains the following resources:
 * MySQL Dev server
-* MySQL Productie server
-* B2C Tenant
+* MySQL Production server
+* ADB2C Tenant
 * App Service (website)
-* Function (Voor login checks)
+* Azure Function (To add user groups to the login tokens)
