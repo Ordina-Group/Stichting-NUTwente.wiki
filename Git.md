@@ -14,15 +14,15 @@ When an idea is being processed for a potential sprint item they will be moved h
 
    **3. Ready**
 
-After an item has gone through refinement and has been asigned a DoD it will be moved here. these items are the ones that have a concrete way to test if they have been completed and can be picked up in a sprint.
+After an item has gone through refinement and has been assigned a DoD it will be moved here. these items are the ones that have a concrete way to test if they have been completed and can be picked up in a sprint.
 
-   **4. In sprint**
+   **4. In Progress**
 
-When an item has been picked up by a contributer it is moved here and asigned to a contributer. This way we know who is currently working on what issue.
+When an item has been picked up by a contributor it is moved here and assigned to a contributor. This way we know who is currently working on what issue.
 
-   **5. Done**
+   **5. Awaiting Peer Review**
 
-After the issue has gone through production it is placed here. This means that the contributer who is working on the issue feels like they have solved said issue and are ready for a peer/code review. If an item has passed the review and the nessesairy checks within github itself then it will be moved to the next state, if not they will be moved back to the previous one.
+After the issue has gone through development it is placed here. This means that the contributor who is working on the issue feels like they have solved said issue and are ready for a peer/code review. If an item has passed the review and the necessary checks within GitHub itself then it will be moved to the next state, if not they will be moved back to the previous one.
 
    **6. In production**
 
@@ -48,5 +48,5 @@ When making a new branch the syntax used should be:
 The types of changes used are:
 - **Feature**         For when new features are added.
 - **Enhancement**     For when and older functionality should be cleaned up
-- **Bug**             For when a known bug is being adressed
+- **Bug**             For when a known bug is being addressed
 - **Fix**             For when a small fix had to be pushed through as soon as possible
