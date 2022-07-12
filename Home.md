@@ -3,4 +3,5 @@ Welkom op de Nutwente wiki! Deze wiki documenteert het project Nutwente, zodat m
 De Nutwente-database is een applicatie waarin de Stichting Nutwente haar gastgezinnen administratie voert. Voor vrijwilligers van de groep Huisvesting, die intakegesprekken voeren met gastgezinnen en deze gastgezinnen begeleiden, biedt de Nutwente-database een basisadministratie waarin zij de situatie per gastgezin kunnen bijhouden. In tegenstelling tot een administratie in een spreadsheet kunnen vrijwilligers eenvoudig aan hun administratieve taken voldoen, zien zij juiste en actuele informatie over hun gastgezinnen en krijgt Nutwente actueel inzicht in de plaatsingen, zodat gastgezinnen zich gesteund voelen en de kans op succesvolle plaatsingen hoog blijft. De Nutwente-database registreert aanmeldingen van gastgezinnen, ondersteunt het proces van intakes, en administreert plaatsingen van Oekraïners in gastgezinnen in Twente.
 
 ![Proces Huisvesting](https://user-images.githubusercontent.com/275768/178414216-a4e0e8ea-78f3-494a-a3b5-2f6930270724.png)
-.
+
+De Nutwente-database ondersteunt alleen de stappen Aanmelden, Intake Gastgezinnen, Matchen, Plaatsen en Begeleiden. Het systeem verwerkt geen persoonsinformatie over te plaatsen en geplaatste Oekraïeners.
