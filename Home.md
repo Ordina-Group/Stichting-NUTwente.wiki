@@ -6,3 +6,5 @@ De Nutwente-database is een applicatie waarin de Stichting Nutwente haar gastgez
 
 
 De Nutwente-database ondersteunt alleen de stappen Aanmelden, Intake Gastgezinnen, Matchen, Plaatsen en Begeleiden. Het systeem verwerkt geen persoonsinformatie over te plaatsen en geplaatste Oekraïeners. Het systeem kent drie rollen: Secretariaat, Vrijwilliger (voor intakers en buddies) en Coördinator.
+
+Om een idee te krijgen hoe een en ander in z'n werk gaat zijn persona's en scenario's toegevoegd. Uiteraard betreft dit fictieve personen, maar het proces is realistisch beschreven.
