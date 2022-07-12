@@ -39,7 +39,9 @@ Items should be picked up in the next sprint.
 3. **Prio 3**
 Items are items with normal priority.
 4. **Prio 4**
-Items are 'could haves', these are the ones that are fun ideas but not necessary
+Items are 'could haves', these are the ones that are useful but not necessary
+5. **Prio 5**
+Items are waiting until the backlog is empty enough. It is not a problem if they wait infinitely.
 
 # Branch Naming conventions
 
