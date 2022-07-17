@@ -15,6 +15,7 @@
 2. Stroomschema's
     * [[Statussen|Status-flow]]
     * [[Gebruikers|Userflow]]
+3. [[Businesslaag|Businesslaag]]
 ## Infrastructuur
 ## Voortbrengingsproces
 1. [[Azure omgeving|Azure-omgeving]]
