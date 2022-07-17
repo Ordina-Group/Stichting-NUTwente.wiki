@@ -10,7 +10,7 @@ Verantwoordelijk voor het opslaan en ophalen van de Gastgezinnen uit de database
 **MailService**
 Verantwoordelijk voor het afhandelen van de mailnotificaties. Wordt meestal niet direct aangeroepen, maar via de MailHelper. 
 
-Belangrijkste is dat je hierbij niet zomaar een afzendadres gebruikt maar een door je mailprovider gecontro-leerde adres. Zo kun je via sendgrid niet zomaar van afzendadres wisselen. Let hierbij ook op de api-key die in de properties opgeslagen staat. 
+Belangrijkste is dat je hierbij niet zomaar een afzendadres gebruikt maar een door je mailprovider gecontroleerde adres. Zo kun je via sendgrid niet zomaar van afzendadres wisselen. Let hierbij ook op de api-key die in de properties opgeslagen staat. 
 
 **PersoonService**
 Verantwoordelijk voor het opslaan en ophalen van Personen uit de database. Hierbij gaat het meestal om vrijwilligers en verantwoordelijke personen binnen het systeem. 
