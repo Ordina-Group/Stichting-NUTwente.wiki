@@ -95,3 +95,5 @@ Nu ben je aangekomen bij logging. Er zijn echter meerdere soorten logging binnen
 
 ## Voor alle logging informatie dat je kan benaderen via queries klick je op logs onder het kopje general
 ![image](https://user-images.githubusercontent.com/107199015/179741309-e43a4e91-467d-4f29-a144-a30f35aa6621.png)
+
+Vanuit de Nutwente Resource Group kan je ook bij deze pagina's komen, zowel de logging als het monitoren. Het is echter aangeraden als je het voor de eerste keer doet om de routes te volgen in deze wiki pagina.
