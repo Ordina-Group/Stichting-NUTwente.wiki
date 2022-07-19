@@ -9,6 +9,73 @@
 3. Nu kom je bij de monitoring tools je scherm zou er zo uit moeten zien
 ![image](https://user-images.githubusercontent.com/107199015/179713675-38f3cd4c-93c5-44c8-895f-1d66dc7b6867.png)
 
+## Wat zijn de opties binnen Monitoring?
+### Activity Log
+
+![image](https://user-images.githubusercontent.com/107199015/179743279-9861cdef-2a74-4edc-ad0a-8944261b15cb.png)
+
+In dit scherm worden de acties bijgehouden die worden gedaan die aanpassingen doen binnen NuTwente monitoring
+
+### Acces control
+
+![image](https://user-images.githubusercontent.com/107199015/179743772-bec7ce32-11cc-47d5-b7f5-3f736cd3a49e.png)
+
+In dit scherm worden de rechten weergeven van alle rollen/ users binnen de applicatie
+
+### Live metrics
+
+![image](https://user-images.githubusercontent.com/107199015/179744073-3cdc294c-bc98-4638-a806-8d1101cb3fa1.png)
+
+In dit scherm kan je live de applicatie monitoren
+
+### Availability
+
+![image](https://user-images.githubusercontent.com/107199015/179744328-53591f27-f4ad-4681-8109-a331844a8ab1.png)
+
+Deze pagina is exclusief voor availability.
+Op dit moment zit hier 1 test in die controleert of de site van NuTwente online is.
+
+### Transation search
+
+![image](https://user-images.githubusercontent.com/107199015/179744693-0967fc99-70e7-4c27-ac3f-d18bd13804e5.png)
+
+Hier kan je een log vinden van alle transaction (denk aan: get/post/tests voor availability)
+
+### Failures
+
+![image](https://user-images.githubusercontent.com/107199015/179744971-0acb9514-c3b2-4fd4-8244-a96b446a7e25.png)
+
+In dit scherm worden alle failures gelogd
+
+### Performance
+
+![image](https://user-images.githubusercontent.com/107199015/179745230-6ca01406-51f9-4c8b-b7a7-6ff6e58f04c0.png)
+
+In dit scherm wordt de performance van de website bijgehouden
+
+### Metrics
+
+![image](https://user-images.githubusercontent.com/107199015/179745519-06361b48-5e5d-4d90-b495-d573d888a15b.png)
+
+
+In dit scherm kan je metrics maken van alle eerder genoemde logging data.
+Als voorbeeld heb ik hier de som van alle uitgevoerde tests omgezet in een grafiek.
+
+### Users
+
+![image](https://user-images.githubusercontent.com/107199015/179746093-c4b9a62c-a195-4697-a600-7f1abab8cb5d.png)
+
+In dit scherm kan je de activiteit van users bekijken.
+Deze kunnen ook worden geplot als bar/line of area chart.
+
+Sessions en events laten meer opgedeeld de activiteiten van users zien. 
+
+Sessions laat pakt niet unieke users maar pakt alle sessies en telt deze bij elkaar op.
+Deze kunnen ook worden geplot als bar/line of area chart.
+
+Events pakt alle acties die er gedaan zijn op de website en telt die bij elkaar op.
+Deze kunnen ook worden geplot als bar/line of area chart.
+
 # Hoe kom je bij de Logging?
 1. Eerst ga je naar home in de Ordina NV directory
 
