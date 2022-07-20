@@ -12,10 +12,10 @@ Alle requests naar de server tellen hier
 We valideren of deze tests werken door in te loggen met 4 verschillende accounts
 Het verwachte resultaat is:
 Er zijn 4 users te zien zijn in de user logging
-[NuTwente1@gmail.com](mailto:NuTwente3@gmail.com)
-[NuTwente2@gmail.com](mailto:NuTwente3@gmail.com)
-[NuTwente3@gmail.com](mailto:NuTwente3@gmail.com)
-[NuTwente4@gmail.com](mailto:NuTwente4@gmail.com)
+1. [NuTwente1@gmail.com]
+2. [NuTwente2@gmail.com]
+3. [NuTwente3@gmail.com]
+4. [NuTwente4@gmail.com]
 
 Minimaal 4 requests komen zijn gelogd op de server om in te loggen
 
