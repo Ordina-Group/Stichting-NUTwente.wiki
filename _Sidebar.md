@@ -10,6 +10,7 @@
    3. [[Babs plaatst Oekraïeners|Scenario:-Babs-plaatst-Oekraieners]]
    4. [[Henk en Tonny maken kennis met de Nutwente-database|Scenario:-Nieuwe-buddies]]
    5. [[Babs informeert de Veiligheidsregio|Scenario:-de-Veiligheidsregio]]
+3. [[Notificaties|Notificaties]]
 ## Software Ontwerp
 1. [[Autorisaties voor Azure-groepen|Permissions]]
 2. Stroomschema's
