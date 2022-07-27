@@ -9,7 +9,7 @@ The Azure Resource group contains the following resources:
 * App Service (website)
 * Azure Function (To add user groups to the login tokens)
 
-# Validatie van de Azure monitoring/logging
+# Validatie van de Azure monitoring/logging werkt in de live omgeving
 
 ## Failed request
 Na onderzoek achter gekomen dat Azure niet de HTTP standaarden aanhoud.
@@ -183,4 +183,53 @@ Nu kom je bij de monitoring tools. Voor meer informatie wat elke pagina doet kan
 
 Binnen deze omgeving houden we dezelfde gegevens bij als bij de live server.
 
-#  Hoe we dit hebben gevalideerd dat het werkt?
+#  Hoe/ wanneer is gevalideerd dat de monitoring van de development omgeving werkt?
+
+## Failed request
+Failed requests zijn getest door foutieve acties uit te voeren in de development omgeving
+
+Na testen is gevalideerd dat het werkt op 27/07/2022
+Bekijk het komende figuur:
+
+*hier komt test validatie figuur*
+
+
+## Server response time
+Overgeslagen voor dezelfde reden als live omgeving. We missen de expertise en dit heeft te weinig invloed op het eind product om het waard te maken iemand hier in op te leiden.
+
+## Server requests/ User logging/ Sessions/ Events
+Alle requests naar de server tellen hier
+
+We valideren of deze tests werken door in te loggen met 4 verschillende accounts
+Het verwachte resultaat is:
+Er zijn 4 users te zien zijn in de user logging
+1. [NuTwente1@gmail.com]
+2. [NuTwente2@gmail.com]
+3. [NuTwente3@gmail.com]
+4. [NuTwente4@gmail.com]
+
+Minimaal 4 requests komen zijn gelogd op de server om in te loggen
+
+In Sessions zou je kunnen zien dat deze 4 users zijn ingelogd zijn genavigeerd naar de homepage en weer zijn uitgelogd.
+
+Dit zou een hoop events als resultaat hebben voor de events logging (hoeveelheid onbekend).
+
+Na testen is gevalideerd dat het bijhouden van users via monitoring werkt op 27/07/2022
+Bekijk het komende figuur:
+
+*Insert User test results*
+
+Na testen is gevalideerd dat het bijhouden van sessies via monitoring werkt op 27/07/2022
+Bekijk het komende figuur:
+
+*Insert sessions test results*
+
+Er is ook niet getest op events.
+Sinds in de live omgeving duidelijk werd dat het bijhouden van events niet werkt gebruiken we dit niet als metric.
+Daarom gebruiken we dit ook niet als metric in de development omgeving.
+Daarom is dit geskipt.
+
+
+## Checking if the server is available
+Nog niet getests sinds we de server zouden moeten platleggen om te valideren of dit werkt.
+Echter is er een test gebruikt met de validatie van Microsoft zelf. Daarom kunnen we zelfs zonder validatie redelijk zeker zijn van deze check.
