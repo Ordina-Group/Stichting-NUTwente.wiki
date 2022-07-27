@@ -191,8 +191,9 @@ Failed requests zijn getest door foutieve acties uit te voeren in de development
 Na testen is gevalideerd dat het werkt op 27/07/2022
 Bekijk het komende figuur:
 
-*hier komt test validatie figuur*
+![image](https://user-images.githubusercontent.com/107199015/181251041-847b79f6-5946-42d7-9e06-1be990fa6224.png)
 
+Dit resultaat is behaald door een formulier foutief in te vullen door als alle antwoorden die dit toelieten "Henk" in te voeren.
 
 ## Server response time
 Overgeslagen voor dezelfde reden als live omgeving. We missen de expertise en dit heeft te weinig invloed op het eind product om het waard te maken iemand hier in op te leiden.
@@ -208,16 +209,16 @@ Er zijn 4 users te zien zijn in de user logging
 3. [NuTwente3@gmail.com]
 4. [NuTwente4@gmail.com]
 
-Minimaal 4 requests komen zijn gelogd op de server om in te loggen
+Omdat dit getest wordt op 2 verschillende browsers en NuTwente1@gmail.com 2x getest voor elke browser verwachten we 10 succesvolle inlog acties.
 
-In Sessions zou je kunnen zien dat deze 4 users zijn ingelogd zijn genavigeerd naar de homepage en weer zijn uitgelogd.
 
-Dit zou een hoop events als resultaat hebben voor de events logging (hoeveelheid onbekend).
 
 Na testen is gevalideerd dat het bijhouden van users via monitoring werkt op 27/07/2022
 Bekijk het komende figuur:
 
-*Insert User test results*
+![image](https://user-images.githubusercontent.com/107199015/181253241-3c8dfad4-23fe-434a-b4d6-e711be214f65.png)
+
+In Sessions zou je kunnen zien dat deze 4 users 2x zijn ingelogd (NuTwente1@gmail.com 4X).
 
 Na testen is gevalideerd dat het bijhouden van sessies via monitoring werkt op 27/07/2022
 Bekijk het komende figuur:
