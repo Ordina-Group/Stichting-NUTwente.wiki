@@ -1,9 +1,5 @@
 ## Functioneel Ontwerp
-1. Persona's
-   1. [[Henri Eijgenhuijsen|Henri-Eijgenhuijsen]]
-   2. [[Tonny te Marvelde|Tonny-te-Marvelde]]
-   3. [[Babs Alink|Babs-Alink]]
-   4. [[Jos Nijland|Jos-Nijland]]
+1. Persona's [[Mensen betrokken bij het project]]
 2. [[User Stories (Scenario's)]]
 3. [[Notificaties|Notificaties]]
 ## Software Ontwerp
