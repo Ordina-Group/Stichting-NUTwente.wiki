@@ -9,7 +9,8 @@ The Azure Resource group contains the following resources:
 * App Service (website)
 * Azure Function (To add user groups to the login tokens)
 
-# Overview
+# Azure monitoring en logging hoe kom ik waar en wat doet elke pagina?
+
 ## Failed request
 Na onderzoek achter gekomen dat Azure niet de HTTP standaarden aanhoud.
 Azure doet: Success check for Azure Function is equivalent to "no exception thrown" and a Failed check is "exception thrown". Raising an exception and not returning a HTTP response will mark the Function execution as "Fail".
@@ -60,6 +61,8 @@ Bekijk het komende figuur voor de uitkomsten van de test:
 ## Checking if the server is available
 Nog niet getests sinds we de server zouden moeten platleggen om te valideren of dit werkt.
 Daarom is er voor een alternatief gekozen en dit alternatief houd in dat er wordt gewacht tot de server een keer crashed of dat de server voor andere werkzaamheden al platgelegd moet worden. Op deze momenten kunnen we de werkelijke downtime vergelijken met de door Azure gemeten downtime en zo valideren of dit werkt
+
+# Azure monitoring en logging hoe kom ik waar en wat doet elke pagina?
 
 # Hoe kom je bij de monitoring?
 1. Eerst ga je naar home in de Ordina NV directory
@@ -139,7 +142,9 @@ Deze kunnen ook worden geplot als bar/line of area chart.
 Events pakt alle acties die er gedaan zijn op de website en telt die bij elkaar op.
 Deze kunnen ook worden geplot als bar/line of area chart.
 
-# Hoe kom je bij de Logging?
+# Azure monitoring en logging hoe kom ik waar en wat doet elke pagina?
+
+## Hoe kom je bij de Logging?
 1. Eerst ga je naar home in de Ordina NV directory
 
 ![image](https://user-images.githubusercontent.com/107199015/179713537-1cccd186-673e-40e3-a3e0-700b30429d02.png)
