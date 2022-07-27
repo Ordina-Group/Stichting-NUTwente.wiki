@@ -9,7 +9,7 @@ The Azure Resource group contains the following resources:
 * App Service (website)
 * Azure Function (To add user groups to the login tokens)
 
-# Azure monitoring en logging hoe kom ik waar en wat doet elke pagina?
+# Validatie van de Azure monitoring/logging
 
 ## Failed request
 Na onderzoek achter gekomen dat Azure niet de HTTP standaarden aanhoud.
