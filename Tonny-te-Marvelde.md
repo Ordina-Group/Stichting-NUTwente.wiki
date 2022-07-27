@@ -1,5 +1,0 @@
-Tonny, 24 jaar, is koordirigent en pas klaar met haar opleiding tot muziekpedagoog aan het conservatorium ArtEZ in Enschede, waar ze geboren en getogen is. Ze gaat graag uit en heeft wel vriendjes, maar ze is nog niet toe aan een vaste relatie. Zij vindt het heel leuk om met amateurkoren te werken, vanwege de gezellige ongedwongen sfeer waarin muzikaal presteren samengaat met fun. Tonny is nog zoekend, want ze weet nog niet precies wat ze wil na haar afstuderen.
-
-Tonny heeft zich op 24 mei aangemeld als vrijwilliger bij Nutwente en wil graag meehelpen met het begeleiden van gastgezinnen. Om zelf Oekraïeners in huis te nemen vindt ze echt een stap te ver, maar op deze manier kan ze zich toch ook nuttig maken. Tonny is heel handig met haar mobiele telefoon en haar laptop. Ze onderhoudt ook haar eigen website. Van programmeren en zo heeft ze echter geen verstand. Ze vindt het wel fijn om alle informatie altijd bij zich te hebben op haar mobieltje. Pen en papier heeft ze al weken niet aangeraakt...
-
-Tonny heeft in de Nutwente-database de rol van Vrijwilliger.
