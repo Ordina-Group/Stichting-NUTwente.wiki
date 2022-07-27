@@ -64,7 +64,7 @@ Daarom is er voor een alternatief gekozen en dit alternatief houd in dat er word
 
 # Azure monitoring en logging hoe kom ik waar en wat doet elke pagina?
 
-# Hoe kom je bij de monitoring?
+## Hoe kom je bij de monitoring?
 1. Eerst ga je naar home in de Ordina NV directory
 
 ![image](https://user-images.githubusercontent.com/107199015/179713537-1cccd186-673e-40e3-a3e0-700b30429d02.png)
