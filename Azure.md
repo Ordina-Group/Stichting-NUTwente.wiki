@@ -223,13 +223,11 @@ In Sessions zou je kunnen zien dat deze 4 users 2x zijn ingelogd (NuTwente1@gmai
 Na testen is gevalideerd dat het bijhouden van sessies via monitoring werkt op 27/07/2022
 Bekijk het komende figuur:
 
-*Insert sessions test results*
+![image](https://user-images.githubusercontent.com/107199015/181469565-d2aedd07-9f3d-4f78-8baf-a67d351dd084.png)
 
-Er is ook niet getest op events.
+Er is niet getest op events.
 Sinds in de live omgeving duidelijk werd dat het bijhouden van events niet werkt gebruiken we dit niet als metric.
 Daarom gebruiken we dit ook niet als metric in de development omgeving.
-Daarom is dit geskipt.
-
 
 ## Checking if the server is available
 Nog niet getests sinds we de server zouden moeten platleggen om te valideren of dit werkt.
