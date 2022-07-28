@@ -220,7 +220,7 @@ Bekijk het komende figuur:
 
 In Sessions zou je kunnen zien dat deze 4 users 2x zijn ingelogd (NuTwente1@gmail.com 4X).
 
-Na testen is gevalideerd dat het bijhouden van sessies via monitoring werkt op 27/07/2022
+Na testen is gevalideerd dat het bijhouden van sessies via monitoring werkt op 28/07/2022
 Bekijk het komende figuur:
 
 ![image](https://user-images.githubusercontent.com/107199015/181469565-d2aedd07-9f3d-4f78-8baf-a67d351dd084.png)
