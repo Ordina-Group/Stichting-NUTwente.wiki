@@ -10,6 +10,5 @@
 3. [[Businesslaag|Businesslaag]]
 ## Infrastructuur
 ## Voortbrengingsproces
-1. [[Azure omgeving|Azure-omgeving]]
-2. [[Code Conventies|Code-Conventies]]
-3. [[Github Inrichting|GitHub]]
+1. [[Code Conventies|Code-Conventies]]
+2. [[Github Inrichting|GitHub]]
