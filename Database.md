@@ -3,7 +3,9 @@ om een aanpassing te maken moeten de volgende stappen doorlopen worden:
 
 # 1. Connectie met de Database
 
-om deze connectie te krijgen heb je hetvolgende nodig:
+Om het project lokaal te kunnen runnen moet je ip op de whitelist staan van de development Azure SQL server. Dit doe je door in Azure de development SQL server op te zoeken (de server, niet de database zelf). Vervolgens druk je in de linker kolom op "Networking" en daarna op "Add your client IPv4 address ([ip address])".
+
+Om deze connectie te krijgen heb je hetvolgende nodig:
 * Database connection string
 * account login gegevens
 
