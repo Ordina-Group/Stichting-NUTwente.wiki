@@ -1,5 +1,5 @@
 ## Functioneel Ontwerp
-1. Persona's [[Eindgebruiker Persona’s]]
+1. [[Eindgebruiker Persona’s]]
 2. [[User Stories (Scenario's)]]
 3. [[Notificaties|Notificaties]]
 ## Software Ontwerp
