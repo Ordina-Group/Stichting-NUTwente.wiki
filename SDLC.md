@@ -18,7 +18,7 @@ Wanneer een probleem of een wens aankomt bij het team zal hier een issue voor aa
 - Wat zijn alternatieve oplossingen? (indien mogelijk)
 - Wat is de DoD? (Definition of Done)
 
-de definition of done zal opgesplitst worden in simpele testbare acties, dit om het voor de developers overzichtelijk te maken en het makkelijker te maken voor de tester om concrete tests uit te voeren.
+De definition of done zal opgesplitst worden in simpele testbare acties, dit om het voor de developers overzichtelijk te maken en het makkelijker te maken voor de tester om concrete tests uit te voeren.
 
 ## Refinement 
 
@@ -34,4 +34,4 @@ Wanneer een issue afgewerkt is zal een pull request aangevraagd worden voor de b
 
 ## Test omgeving
 
-Voordat een issue door kan gaan naar de life omgeving komt deze eerst terecht in de development test omgeving. deze omgeving dient als een testomgeving voor de testers binnen het project en dient als laatste controle. de testers zullen aan de hand van de definition of done kijken of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze test goed doorstaan is zal het issue naar de main omgeving gezet worden, anders zal het terug gaan naar in progress met de informatie uit het tester review
+Voordat een issue door kan gaan naar de life omgeving komt deze eerst terecht in de development test omgeving. Issue's moeten duidelijke testbare eigenschappen (devinition of done) hebben voordat het naar de test omgeving mag. deze omgeving dient als een testomgeving voor de testers binnen het project en dient als laatste controle. de testers zullen aan de hand van de definition of done kijken of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze test goed doorstaan is zal het issue naar de main omgeving gezet worden, anders zal het terug gaan naar in progress met de informatie uit het tester review
