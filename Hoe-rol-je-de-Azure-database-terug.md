@@ -79,6 +79,4 @@ a.	Dit ziet er zo uit: “Initial Catalog=nutwente-dev_NoBratworst;”
 8.	Click “update” binnen de column “AZURE_SQL_CONNECTION_STRING”
 9.	Vul hier de nieuwe link in die verkregen is bij stap 4
 
-a.	Format van deze link is 
-
-i.	“Server=tcp:nutwente-server.database.windows.net,1433;Initial Catalog=[Naam van Database];Authentication=Active Directory Default”
+a.	Format van deze link is: “Server=tcp:nutwente-server.database.windows.net,1433;Initial Catalog=[Naam van Database];Authentication=Active Directory Default”
