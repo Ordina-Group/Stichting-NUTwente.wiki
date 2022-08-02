@@ -13,13 +13,13 @@ NuTwente4@gmail.com	->	TestAccount4 	->	group-coordinator
 
 ## Huidige Sendgrid mail secret naming Live environment
 
-b  	->	Barbara 	->	Vrijwilliger/Coordinator
+b  	->	Vrijwilliger/Coordinator
 
-o	->	Olga 	        ->	Vrijwilliger/Secretaritaat
+o	->	Vrijwilliger/Secretaritaat
 
-r	->	Raymond 	->	Vrijwilliger
+r	->	Vrijwilliger
 
-t	->	Tatjana         ->	Geen rol
+t	->	Geen rol
 
 ## Huidige Sendgrid mail secret naming development environment
 
