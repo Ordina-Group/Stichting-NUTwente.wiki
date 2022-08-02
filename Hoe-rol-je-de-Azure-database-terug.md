@@ -15,18 +15,11 @@ Het herstellen van een database via de “restore” functie van Azure kan tot 1
 1.	Ga naar “Back-ups” onder de categorie “Data management”
 2.	Selecteer “Restore” in de meest rechter column van de optie nutwente-dev (Als je de live database wil terugrollen selecteer “nutwente-server”)
 3.	Selecteer voor een terugrol binnen 1 week bij “Select source” de optie “Point-in-time”
-
-a.	Wanneer de terugrol naar een situatie is van langer dan een week terug selecteer “Long-term backup retention”
-
-i.	Wanneer je dit doet hoed je geen datum op te geven en kan je in plaats daarvan een backup selecteren vanuit de opties
-
 4.	 Selecteer de datum en tijd bij “Restore point (UTC)”
 5.	Vernoem nu je database zodat je zelf weet hoe je de nieuwe database noemt
-
-a.	Dit doe je door een herkenbare naam in te vullen bij “Database name”
-
-6.	Selecteer nu links onderaan de pagina “Next : Review + create”
-7.	Controleer in dit scherm of alle data klopt
+6.	Dit doe je door een herkenbare naam in te vullen bij “Database name”
+7.	Selecteer nu links onderaan de pagina “Next : Review + create”
+8.	Controleer in dit scherm of alle data klopt
 
 a.	Als alles klopt click op “create”
 
@@ -34,7 +27,7 @@ b.	Als niet alles klopt click op “previous”
 
 i.	Wanneer je alle gegevens hebt aangepast zodat ze wel kloppen click weer op “Next : Review + create” Check of alles klopt en click op “create”
 
-8.	Wacht tot de nieuwe database is deployed, zolang de pagina zegt “Deployment is in progress” is de database nog niet klaar.
+9.	Wacht tot de nieuwe database is deployed, zolang de pagina zegt “Deployment is in progress” is de database nog niet klaar.
 
  
 ## Aanmaken van een database die meer dan 1 week in het verleden valt
