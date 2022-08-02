@@ -1,8 +1,6 @@
 # Mail test
 ## Test accounts voor dev en live environment
 
-casper.hooft@ordina.nl 	->	Hooft, Casper	->	application administrator + global admin
-
 NuTwente1@gmail.com	->	TestAccount1 	->	group-vrijwilliger
 
 NuTwente2@gmail.com	->	TestAccount2 	->	group-superadmin
