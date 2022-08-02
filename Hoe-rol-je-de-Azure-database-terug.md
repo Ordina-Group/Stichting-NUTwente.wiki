@@ -15,16 +15,25 @@ Het herstellen van een database via de “restore” functie van Azure kan tot 1
 1.	Ga naar “Back-ups” onder de categorie “Data management”
 2.	Selecteer “Restore” in de meest rechter column van de optie nutwente-dev (Als je de live database wil terugrollen selecteer “nutwente-server”)
 3.	Selecteer voor een terugrol binnen 1 week bij “Select source” de optie “Point-in-time”
+
 a.	Wanneer de terugrol naar een situatie is van langer dan een week terug selecteer “Long-term backup retention”
+
 i.	Wanneer je dit doet hoed je geen datum op te geven en kan je in plaats daarvan een backup selecteren vanuit de opties
+
 4.	 Selecteer de datum en tijd bij “Restore point (UTC)”
 5.	Vernoem nu je database zodat je zelf weet hoe je de nieuwe database noemt
+
 a.	Dit doe je door een herkenbare naam in te vullen bij “Database name”
+
 6.	Selecteer nu links onderaan de pagina “Next : Review + create”
 7.	Controleer in dit scherm of alle data klopt
+
 a.	Als alles klopt click op “create”
+
 b.	Als niet alles klopt click op “previous”
+
 i.	Wanneer je alle gegevens hebt aangepast zodat ze wel kloppen click weer op “Next : Review + create” Check of alles klopt en click op “create”
+
 8.	Wacht tot de nieuwe database is deployed, zolang de pagina zegt “Deployment is in progress” is de database nog niet klaar.
 
  
@@ -36,9 +45,13 @@ i.	Wanneer je alle gegevens hebt aangepast zodat ze wel kloppen click weer op �
 a.	Dit doe je door een herkenbare naam in te vullen bij “Database name”
 5.	Selecteer nu links onderaan de pagina “Next : Review + create”
 6.	Controleer in dit scherm of alle data klopt
+
 a.	Als alles klopt click op “create”
+
 b.	Als niet alles klopt click op “previous”
+
 i.	Wanneer je alle gegevens hebt aangepast zodat ze wel kloppen click weer op “Next : Review + create” Check of alles klopt en click op “create”
+
 7.	Wacht tot de nieuwe database is deployed, zolang de pagina zegt “Deployment is in progress” is de database nog niet klaar.
 
 ## Hoe overschrijf je de huidige database in dev
@@ -55,7 +68,9 @@ a.	Dit ziet er zo uit: “Initial Catalog=nutwente-dev_NoBratworst;”
 9.	Scroll naar beneden en selecteer “appsettings.json”
 10.	In appsettings.Json navigeer naar “Connectionstrings”
 11.	Pas hierin de variabele "NuTwente" aan
+
 a.	Binnen deze variabele verander je het stukje ”Initial Catalog” naar de ”Initial Catalog” die je hebt gekopierd in stap 5
+
 12.	Wanneer je nu de applicatie build gebruik je de nieuwe dev database
  
 ## Hoe overschrijf je de huidige database in live
@@ -70,5 +85,7 @@ a.	Dit ziet er zo uit: “Initial Catalog=nutwente-dev_NoBratworst;”
 7.	Click op “manage environment” in de column “AZURE_SQL_CONNECTION_STRING”
 8.	Click “update” binnen de column “AZURE_SQL_CONNECTION_STRING”
 9.	Vul hier de nieuwe link in die verkregen is bij stap 4
+
 a.	Format van deze link is 
+
 i.	“Server=tcp:nutwente-server.database.windows.net,1433;Initial Catalog=[Naam van Database];Authentication=Active Directory Default”
