@@ -1,4 +1,4 @@
-# Mail test
+# Test accounts
 ## Test accounts voor dev en live environment
 
 casper.hooft@ordina.nl 	->	Hooft, Casper	->	group-superadmin
