@@ -5,7 +5,7 @@
 3. [[Begrippenlijst|Begrippenlijst]]
 ## Software Ontwerp
 1. [[Businesslaag|Businesslaag]]
-    * [[Autorisaties voor Azure-groepen|Permissions]]
+    * [[Autorisaties voor Azure-groepen|Autorisaties]]
 2. [[Gegevenslaag|Gegevenslaag]]
     * [[Invarianten voor testen|Invarianten voor testen]]
     * [[Betekenis van de status van een gastgezin|Betekenis van de status van een gastgezin]]
