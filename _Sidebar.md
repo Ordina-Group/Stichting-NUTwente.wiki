@@ -17,6 +17,7 @@
 1. [[Database|Database]]
 1. [[Azure|Azure]]
 2. [[Hoe rol je de Azure database terug|Hoe rol je de Azure database terug]]
+1. [[Logging|Logging]]
 ## Voortbrengingsproces
 1. [[Code Conventies|Code-Conventies]]
 2. [[Github Inrichting|GitHub]]
