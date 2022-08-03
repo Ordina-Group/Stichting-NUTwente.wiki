@@ -101,7 +101,7 @@ In dit scherm kan je live de applicatie monitoren
 Deze pagina is exclusief voor availability.
 Op dit moment zit hier 1 test in die controleert of de site van NuTwente online is.
 
-### Transation search
+### Transaction search
 
 ![image](https://user-images.githubusercontent.com/107199015/179744693-0967fc99-70e7-4c27-ac3f-d18bd13804e5.png)
 
