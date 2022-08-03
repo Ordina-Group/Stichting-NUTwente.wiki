@@ -10,6 +10,7 @@
     * [[Gebruikers|Userflow]]
 3. [[Businesslaag|Businesslaag]]
 ## Infrastructuur
+1. [[Database|Database]]
 1. [[Azure|Azure]]
 2. [[Hoe rol je de Azure database terug|Hoe rol je de Azure database terug]]
 ## Voortbrengingsproces
