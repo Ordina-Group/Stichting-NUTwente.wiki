@@ -11,6 +11,7 @@
     * [[Betekenis van de status van een gastgezin|Betekenis van de status van een gastgezin]]
 3. [[Eventlaag|Eventlaag]]
     * [[Notificaties|Notificaties]]
+    * [[Standaard email berichten|Standaard email berichten]]
 4. Stroomschema's
     * [[Statussen|Status-flow]]
     * [[Gebruikers|Userflow]]
