@@ -1,4 +1,4 @@
-Nutwente verwerkt informatie ten behoeve van het plaatsen van Oekraïners bij gastgezinnen in Twente. Dat doet zij in een informatiesysteem voor de werkgroep Huisvesting: de productiedatabase. Daarbij verwerkt Nutwente persoonsgegevens. Nutwente wil de privacy van alle personen graag waarborgen en daarom houdt Nutwente zich aan de regels uit de Uitvoeringswet AVG (UAVG). Dit is vertaald in een aantal privacymaatregelen, die in dit issue bijeen zijn gebracht en die gelden voor alle verwerkingen in de productiedatabase.
+Nutwente verwerkt informatie ten behoeve van het plaatsen van Oekraïners bij gastgezinnen in Twente. Dat doet zij in een informatiesysteem voor de werkgroep Huisvesting: de productiedatabase. Daarbij verwerkt Nutwente persoonsgegevens. Nutwente wil de privacy van alle personen graag waarborgen en daarom houdt Nutwente zich aan de regels uit de Uitvoeringswet AVG (UAVG). Dit is vertaald in een aantal privacymaatregelen, die in [Issue #509](https://github.com/OrdinaNederland/Stichting-NUTwente/issues/509) bijeen zijn gebracht en die gelden voor alle verwerkingen in de productiedatabase.
 
 # Privacy Principes
 
