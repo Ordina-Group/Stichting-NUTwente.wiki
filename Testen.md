@@ -23,10 +23,10 @@ t	->	Geen rol
 
 ## Huidige Sendgrid mail secret naming development environment
 
-b  	->	TestAccount4 	->	Coordinator
+b  	->	NuTwente4@gmail.com 	->	TestAccount4 	->Coordinator
 
-o	->	TestAccount3 	->	Secretaritaat
+o	->	NuTwente3@gmail.com 	->	TestAccount3 	->Secretaritaat
 
-r	->	TestAccount1 	->	Vrijwilliger
+r	->	NuTwente1@gmail.com 	->	TestAccount1 	->Vrijwilliger
 
-t	->	TestAccount2 	->	group-superadmin
+t	->	NuTwente2@gmail.com 	->	TestAccount2 	->group-superadmin
