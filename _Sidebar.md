@@ -4,11 +4,14 @@
 3. [[Notificaties|Notificaties]]
 3. [[Begrippenlijst|Begrippenlijst]]
 ## Software Ontwerp
-1. [[Autorisaties voor Azure-groepen|Permissions]]
-2. Stroomschema's
+1. [[Businesslaag|Businesslaag]]
+    * [[Autorisaties voor Azure-groepen|Permissions]]
+2. [[Gegevenslaag|Gegevenslaag]]
+    * [[Betekenis van de status van een gastgezin|Betekenis van de status van een gastgezin]]
+3. [[Eventlaag|Eventlaag]]
+4. Stroomschema's
     * [[Statussen|Status-flow]]
     * [[Gebruikers|Userflow]]
-3. [[Businesslaag|Businesslaag]]
 ## Infrastructuur
 1. [[Database|Database]]
 1. [[Azure|Azure]]
