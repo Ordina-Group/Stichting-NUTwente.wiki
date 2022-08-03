@@ -13,7 +13,7 @@
     * [[Notificaties|Notificaties]]
     * [[Standaard email berichten|Standaard email berichten]]
 4. Stroomschema's
-    * [[Statussen|Status-flow]]
+    * [[Status-flow|Status-flow]]
     * [[Gebruikers|Userflow]]
 5. [[Informatiebeveiliging|Informatiebeveiliging]]
 ## Infrastructuur
