@@ -10,7 +10,7 @@
 3. [[Businesslaag|Businesslaag]]
 ## Infrastructuur
 1. [[Azure|Azure]]
-2. [[Github Inrichting|GitHub]]
+2. [[Hoe rol je de Azure database terug|Hoe rol je de Azure database terug]]
 ## Voortbrengingsproces
 1. [[Code Conventies|Code-Conventies]]
 2. [[Github Inrichting|GitHub]]
