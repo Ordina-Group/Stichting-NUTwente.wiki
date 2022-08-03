@@ -16,10 +16,10 @@
     * [[Gebruikers|Userflow]]
 5. [[Informatiebeveiliging|Informatiebeveiliging]]
 ## Infrastructuur
-1. [[Database|Database]]
-2. [[Azure|Azure]]
-3. [[Hoe rol je de Azure database terug|Hoe rol je de Azure database terug]]
-4. [[Logging|Logging]]
+1. [[Azure|Azure]]
+2. [[Database|Database]]
+    * [[Hoe rol je de Azure database terug|Hoe rol je de Azure database terug]]
+3. [[Logging|Logging]]
 ## Voortbrengingsproces
 1. [[Github Inrichting|GitHub]]
 2. [[Software Development Life Cycle|Software Development Life Cycle]]
