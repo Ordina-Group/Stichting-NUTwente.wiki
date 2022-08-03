@@ -10,6 +10,7 @@
     * [[Invarianten voor testen|Invarianten voor testen]]
     * [[Betekenis van de status van een gastgezin|Betekenis van de status van een gastgezin]]
 3. [[Eventlaag|Eventlaag]]
+    * [[Notificaties|Notificaties]]
 4. Stroomschema's
     * [[Statussen|Status-flow]]
     * [[Gebruikers|Userflow]]
