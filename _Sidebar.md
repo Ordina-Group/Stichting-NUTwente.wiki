@@ -2,6 +2,7 @@
 1. [[Eindgebruiker Persona's]]
 2. [[User Stories (Scenario's)]]
 3. [[Notificaties|Notificaties]]
+3. [[Begrippenlijst|Begrippenlijst]]
 ## Software Ontwerp
 1. [[Autorisaties voor Azure-groepen|Permissions]]
 2. Stroomschema's
