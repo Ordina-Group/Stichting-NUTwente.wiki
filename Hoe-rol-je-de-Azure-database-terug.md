@@ -8,7 +8,7 @@ Het herstellen van een database via de “restore” functie van Azure kan tot 1
 3.	Als deze optie er niet tussenstaat neem contact op met [bas.plijnaer@ordina.nl](mailto:bas.plijnaer@ordina.nl)
 4.	Linksboven in Azure naast de tekst Microsoft Azure klik op de 3 horizontale streepjes
 5.	Klik binnen het verschenen menu op All Services
-6.	Binnen de categorie “Databases” click op Azure SQL
+6.	Binnen de categorie “Databases” click op Azure SQL database
 7.	Ga naar server “nutwenteoekraienedev)” (Als je de live database wil terugrollen selecteer “nutwente-server”)
 
 ## Aanmaken van een database die minder dan 1 week in het verleden valt
