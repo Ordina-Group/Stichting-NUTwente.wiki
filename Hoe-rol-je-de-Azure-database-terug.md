@@ -1,5 +1,5 @@
 # Hoe rol je de Azure database terug
-## Hoelang duurt dit
+## Hoe lang duurt dit
 Het herstellen van een database via de “restore” functie van Azure kan tot 12 uur duren
 ## Stappenplan aanmaken database van een specifieke datum en tijds
 ### Setup
