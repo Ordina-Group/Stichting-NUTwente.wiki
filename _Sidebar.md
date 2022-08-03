@@ -23,3 +23,5 @@
 ## Voortbrengingsproces
 1. [[Code Conventies|Code-Conventies]]
 2. [[Github Inrichting|GitHub]]
+3. [[Testen|Testen]]
+2. [[Deployment|Deployment]]
