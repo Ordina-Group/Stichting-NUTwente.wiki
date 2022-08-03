@@ -9,6 +9,8 @@
     * [[Gebruikers|Userflow]]
 3. [[Businesslaag|Businesslaag]]
 ## Infrastructuur
+1. [[Azure|Azure]]
+2. [[Github Inrichting|GitHub]]
 ## Voortbrengingsproces
 1. [[Code Conventies|Code-Conventies]]
 2. [[Github Inrichting|GitHub]]
