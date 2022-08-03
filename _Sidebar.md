@@ -7,6 +7,7 @@
 1. [[Businesslaag|Businesslaag]]
     * [[Autorisaties voor Azure-groepen|Permissions]]
 2. [[Gegevenslaag|Gegevenslaag]]
+    * [[Invarianten voor testen|Invarianten voor testen]]
     * [[Betekenis van de status van een gastgezin|Betekenis van de status van een gastgezin]]
 3. [[Eventlaag|Eventlaag]]
 4. Stroomschema's
