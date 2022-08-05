@@ -1,37 +1,31 @@
-in dit document staat de manier van werken beschreven
+In dit document staat de manier van werken beschreven voor dit project.
 
 # Scrum
 
-Dit project hanteert een scrum setup waarbij gebruik gemaakt wordt van 1 week sprints met elke dag een daily stand-up van een half uur. Deze standup zal dagelijks bijgewoond worden door de project lead en zal om de week op maandag bijgewoond worden door een contact persoon vanuit NuTwente.
-
-De dagelijkse stand-ups worden gebruikt om de bezigheden van gisteren te bespreken en om aan te geven waar we ons vandaag mee bezig gaan houden. Ook word er tijd genomen om bepaalde issues verder uit te werken indien deze nog niet duidelijk zijn voor de developer of tester.
-
-wanneer de contactpersoon van NuTwente aanwezig is wordt de stand-up gebruikt om nieuwe issues aan de backlog toe te voegen, om priorities toe te kennen aan de issues en om een refinement te doen over de issues die deze week opgepakt worden.
+Dit project hanteert de scrum methode. Wij doen sprints van 1 week waarbij op werkdagen altijd een daily stand-up plaatsvind van ongeveer een half uur. Deze daily stand-up wordt dagelijks bijgewoond door de project lead (Stef Joosten) en zal om de week op maandag bijgewoond worden door een contact persoon vanuit NuTwente.
+De daily stand-ups worden gebruikt voor meerder doeleinden. Als eerste krijgt iedereen in de groep de kans om te bespreken wat ze de vorige werkdag gedaan hebben, waar ze nu mee bezig zijn en wat ze nog gaan doen die dag. Tijdens de stand-up is er ook tijd voor het bespreken van blokkades en het verder uitwerken van issues.
+Als er een contactpersoon van NuTwente aanwezig is wordt de stand-up naast de andere doeleinden ook gebruikt om nieuwe issues aan de back log toe te voegen. Bij de nieuwe issues wordt ook de prioriteit samen met de klant toegekend. 
 
 # Van issue naar main
 
 ## Aanmaken van een issue
 
-Wanneer een probleem of een wens aankomt bij het team zal hier een issue voor aangemaakt worden in de backlog. Dit issue moet de komende punten bevatten:
+Wanneer een probleem, een wens of een defect aankomt bij het team zal hier een issue voor aangemaakt worden in de back log. Dit issue moet de komende punten bevatten:
 - Wat is het probleem?
 - Wat is de oplossing?
 - Wat zijn alternatieve oplossingen? (indien mogelijk)
 - Wat is de DoD? (Definition of Done)
 
-De definition of done zal opgesplitst worden in simpele testbare acties, dit om het voor de developers overzichtelijk te maken en het makkelijker te maken voor de tester om concrete tests uit te voeren.
+De DoD zal opgesplitst worden in testbare acties, dit doen we om het voor de developers en testers het werk overzichtelijk en concreet te maken.
 
 ## Refinement 
+Tijdens de refinement zal een prioritijd aan het issue gekoppeld worden en zal gecontroleerd worden of het issue duidelijk is. Waarbij des te lager de prioriteit, des te meer haast zit er achter. Wanneer een issue niet duidelijk wordt bevonden wordt deze besproken tijdens de daaropvolgende stand-up.
 
-Tijdens de refinement zal een prioritijd aan het issue gekoppeld worden en zal gecontroleerd worden of het issue duidelijk is. Waarbij des te lager de prioriteit, des te meer haast zit er achter.
+## In progress
+Wanneer een issue opgepakt word voor development word deze naar 'in progress' verplaatst binnen het project board. De developer(s) koppelen zichzelf aan het issue om duidelijk te maken wie er mee bezig is.
 
-## in progress
-
-Wanneer een issue opgepakt word voor development word deze naar 'in progress' verplaatst binnen het project board. de developer zal zichzelf aan het issue koppelen om duidelijk te maken wie er mee bezig is.
-
-## peer review
-
-Wanneer een issue afgewerkt is zal een pull request aangevraagd worden voor de branch en zal het issue verplaatst worden naar de 'awaiting peer review' column. Hier zal een andere developer dan weer een review over geven en dan of goedkeuren voor de testomgeving of afkeuren zodat potentiele aanpassingen gemaakt kunnen worden door de originele developer.
+## Peer review
+Wanneer een issue afgewerkt is zal een pull request aangevraagd worden. De issue verplaatst dan  naar de 'awaiting peer review' column. Het verplaatsen van deze issue is de taak van de developer die aan het issue werkt. Wanneer een pull request is aangevraagt zal een andere developer de code nalopen die geschreven is om het issue te voltooien. Het persoon dat de peer revieuw uitvoert kan de pull request goedkeuren of afkeuren. Een pull request wordt altijd afgekeurd als er problemen met de code worden ondervonden. Bij een afkeuring moet er ook duidelijk worden gecommuniceerd wat het probleem is. Bij grotere problemen zal hier een aparte issue voor aangemaakt worden.
 
 ## Test omgeving
-
 Voordat een issue door kan gaan naar de life omgeving komt deze eerst terecht in de development test omgeving. Issue's moeten duidelijke testbare eigenschappen (devinition of done) hebben voordat het naar de test omgeving mag. deze omgeving dient als een testomgeving voor de testers binnen het project en dient als laatste controle. de testers zullen aan de hand van de definition of done kijken of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze test goed doorstaan is zal het issue naar de main omgeving gezet worden, anders zal het terug gaan naar in progress met de informatie uit het tester review
