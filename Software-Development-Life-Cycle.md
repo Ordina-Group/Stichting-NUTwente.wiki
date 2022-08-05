@@ -1,7 +1,7 @@
 In dit document staat de manier van werken beschreven voor dit project.
 
 # Scrum
-Dit project hanteert de scrum methode. Wij doen sprints van 1 week waarbij op werkdagen altijd een daily stand-up plaatsvind van ongeveer een half uur. Deze daily stand-up wordt dagelijks bijgewoond door de project lead (Stef Joosten) en zal om de week op maandag bijgewoond worden door een contact persoon vanuit NuTwente.
+Dit project hanteert de scrum methode. Wij doen sprints van 1 week waarbij op werkdagen altijd een daily stand-up plaatsvind van maximaal een half uur. Deze daily stand-up wordt dagelijks bijgewoond door de project lead (Stef Joosten) en zal om de week op maandag bijgewoond worden door een contactpersoon vanuit NuTwente.
 De daily stand-ups worden gebruikt voor meerder doeleinden. Als eerste krijgt iedereen in de groep de kans om te bespreken wat ze de vorige werkdag gedaan hebben, waar ze nu mee bezig zijn en wat ze nog gaan doen die dag. Tijdens de stand-up is er ook tijd voor het bespreken van blokkades en het verder uitwerken van issues.
 Als er een contactpersoon van NuTwente aanwezig is wordt de stand-up naast de andere doeleinden ook gebruikt om nieuwe issues aan de back log toe te voegen. Bij de nieuwe issues wordt ook de prioriteit samen met de klant toegekend. 
 
@@ -14,7 +14,7 @@ Wanneer een probleem, een wens of een defect aankomt bij het team zal hier een i
 - Wat zijn alternatieve oplossingen? (indien mogelijk)
 - Wat is de DoD? (Definition of Done)
 
-De DoD zal opgesplitst worden in testbare acties, dit doen we om het voor de developers en testers het werk overzichtelijk en concreet te maken.
+De DoD zal opgesplitst worden in testbare acties (checkboxes), dit doen we om het voor de developers en testers het werk overzichtelijk en concreet te maken.
 
 ## Refinement 
 Tijdens de refinement zal een prioritijd aan het issue gekoppeld worden en zal gecontroleerd worden of het issue duidelijk is. Waarbij des te lager de prioriteit, des te meer haast zit er achter. Wanneer een issue niet duidelijk wordt bevonden wordt deze besproken tijdens de daaropvolgende stand-up.
@@ -27,7 +27,7 @@ Wanneer een issue opgepakt word voor development word deze naar 'in progress' ve
 ## peer review
 Wanneer een issue afgewerkt is zal een pull request aangevraagd worden. De issue verplaatst dan  naar de 'awaiting peer review' column. Het verplaatsen van deze issue is de taak van de developers die aan het issue hebben gewerkt. Wanneer een pull request is aangevraagd zal een andere developer de code nalopen die geschreven is om het issue te voltooien. Het persoon dat de peer revieuw uitvoert kan de pull request goedkeuren of afkeuren. Een pull request wordt altijd afgekeurd als er problemen met de code worden ondervonden. Bij een afkeuring moet er ook duidelijk worden gecommuniceerd wat het probleem is. Bij grotere problemen zal hier een aparte issue voor aangemaakt worden.
 
-## Test omgeving
-Voordat een issue door kan gaan naar de life omgeving komt deze eerst terecht in de development test omgeving. Issues moeten duidelijke testbare eigenschappen hebben voordat de issues naar de test omgeving mogen. 
+## Testomgeving
+Voordat een issue door kan gaan naar de live omgeving komt deze eerst terecht in de development test omgeving. Issues moeten duidelijke testbare eigenschappen hebben voordat de issues naar de testomgeving mogen. 
 
-De test omgeving dient laatste controle voordat een issue live gaat. de testers zullen aan de hand van de DoD kijken of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze tests goed doorstaan zijn zullen de issue naar de live omgeving gezet worden. Wanneer de issues niet voldoen aan de tests is het de taak van de testers om een issue aan te maken met het specifieke probleem die de developers dan weer volgens deze manier van werken op zullen pakken.
+De testomgeving dient laatste controle voordat een issue live gaat. De testers zullen aan de hand van de DoD kijken of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze tests goed doorstaan zijn zullen de issue naar de live omgeving gezet worden. Wanneer de issues niet voldoen aan de tests is het de taak van de testers om een issue aan te maken met het specifieke probleem die de developers dan weer volgens deze manier van werken op zullen pakken.
