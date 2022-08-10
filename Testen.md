@@ -1,3 +1,17 @@
+# Aanpak
+Op dit moment wordt er systematisch getest op de volgende 3 manieren:
+1. Automatisch testen op HTML-niveau in Selenium.
+   In elk scenario wikkelt Selenium een aantal transacties af in de testdatabase om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, goed zowel als fout, door een complete log van elk scenario beschikbaar te stellen.
+2. Handmatig testen t.b.v. requirements
+   Een excel-sheet bevat alle situaties die manueel getest moeten worden op een manier dat het spreadsheet tevens als testlogboek te gebruiken is. Elke test is gelinkt aan de requirement die het test, zodat we bij fouten gemakkelijk kunnen opzoeken naar welke requirement we moeten kijken.
+3. Azure monitoring
+   Als er systemen uitvallen, teveel gebruikers op het systeem komen, doorlooptijden traag worden, enzovoorts kunnen de metingen van het Azure platform helpen om te kijken wat er aan de hand is.
+
+# Wensen
+1. Een lijst bijhouden van risico's, om te kunnen bespreken wat dat risico betekent voor Nutwente en wat een test bijdraagt aan het beheersen van dat risico. 
+2. Testen op API-niveau (bijv. JMeter of Gatling) om minder onderhoud aan tests te hebben als er aan de voorkant dingetjes veranderen.
+3. Fouten in de configuratie kunnen ervoor zorgen dat tests in Development slagen, maar dat het systeem toch niet goed werkt in productie. Daarvoor moeten we ook iets verzinnen.
+
 # Test accounts
 ## Test accounts voor dev en live environment
 
