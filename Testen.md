@@ -1,10 +1,15 @@
 # Aanpak
+(TODO: @CasperHooft, wil jij met hyperlinks en toevoegingen aan de onderstaande tekst regelen dat iemand die "erin wil duiken" op de juiste plekken terechtkomt?)
+
 Op dit moment wordt er systematisch getest op de volgende 3 manieren:
 1. Automatisch testen op HTML-niveau in Selenium.
+
    In elk scenario wikkelt Selenium een aantal transacties af in de testdatabase om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, goed zowel als fout, door een complete log van elk scenario beschikbaar te stellen.
 2. Handmatig testen t.b.v. requirements
-   Een excel-sheet bevat alle situaties die manueel getest moeten worden op een manier dat het spreadsheet tevens als testlogboek te gebruiken is. Elke test is gelinkt aan de requirement die het test, zodat we bij fouten gemakkelijk kunnen opzoeken naar welke requirement we moeten kijken.
+
+   Een Excel-sheet bevat alle situaties die manueel getest moeten worden op een manier dat het spreadsheet tevens als testlogboek te gebruiken is. Elke test is gelinkt aan de requirement die het test, zodat we bij fouten gemakkelijk kunnen opzoeken naar welke requirement we moeten kijken.
 3. Azure monitoring
+
    Als er systemen uitvallen, teveel gebruikers op het systeem komen, doorlooptijden traag worden, enzovoorts kunnen de metingen van het Azure platform helpen om te kijken wat er aan de hand is.
 
 # Wensen
