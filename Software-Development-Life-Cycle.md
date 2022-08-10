@@ -17,7 +17,7 @@ Wanneer een probleem, een wens of een defect aankomt bij het team zal hier een i
 De DoD zal opgesplitst worden in testbare acties (checkboxes), dit doen we om het voor de developers en testers het werk overzichtelijk en concreet te maken.
 
 ## Refinement 
-Tijdens de refinement zal een prioritijd aan het issue gekoppeld worden en zal gecontroleerd worden of het issue duidelijk is. Waarbij des te lager de prioriteit, des te meer haast zit er achter. Wanneer een issue niet duidelijk wordt bevonden wordt deze besproken tijdens de daaropvolgende stand-up.
+Tijdens de refinement zal een prioriteit aan het issue gekoppeld worden en zal gecontroleerd worden of het issue duidelijk is. Waarbij des te lager de prioriteit, des te meer haast zit er achter. Wanneer een issue niet duidelijk wordt bevonden wordt deze besproken tijdens de daaropvolgende stand-up.
 
 
 
