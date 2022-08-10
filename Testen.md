@@ -10,7 +10,7 @@ Op dit moment wordt er systematisch getest op de volgende 3 manieren:
    Een Excel-sheet bevat alle situaties die manueel getest moeten worden op een manier dat het spreadsheet tevens als testlogboek te gebruiken is. Elke test is gelinkt aan de requirement die het test, zodat we bij fouten gemakkelijk kunnen opzoeken naar welke requirement we moeten kijken.
 3. Azure monitoring
 
-   Als er systemen uitvallen, teveel gebruikers op het systeem komen, doorlooptijden traag worden, enzovoorts kunnen de metingen van het Azure platform helpen om te kijken wat er aan de hand is.
+   Als er systemen uitvallen, teveel gebruikers op het systeem komen, doorlooptijden traag worden, enzovoorts kunnen de [metingen](Azure.md) van het Azure platform helpen om te kijken wat er aan de hand is.
 
 # Wensen
 1. Een lijst bijhouden van risico's, om te kunnen bespreken wat dat risico betekent voor Nutwente en wat een test bijdraagt aan het beheersen van dat risico. 
