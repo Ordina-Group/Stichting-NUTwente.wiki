@@ -30,4 +30,8 @@ Wanneer een issue afgewerkt is zal een pull request aangevraagd worden. De issue
 ## Testomgeving
 Voordat een issue door kan gaan naar de live omgeving komt deze eerst terecht in de development test omgeving. Issues moeten duidelijke testbare eigenschappen hebben voordat de issues naar de testomgeving mogen. 
 
-De testomgeving dient laatste controle voordat een issue live gaat. De testers zullen aan de hand van de DoD kijken of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze tests goed doorstaan zijn zullen de issue naar de live omgeving gezet worden. Wanneer de issues niet voldoen aan de tests is het de taak van de testers om een issue aan te maken met het specifieke probleem die de developers dan weer volgens deze manier van werken op zullen pakken.
+De testomgeving dient laatste controle voordat een issue live gaat. Alle issues worden alijd eerst gecheckt doormiddel van de automatische tests die draaien met behulp van Jenkins op de development omgeving. Deze automatische tests checken of alle rollen in kunnen loggen en op hun home pagina terecht komen.
+
+Testers zullen nadat de automatische tests gedaan zijn manueel per issue gaan testen aan de hand van de DoD van het betreffende issue. Hierbij controleren de testers of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze tests goed doorstaan zijn zullen de issue naar de live omgeving gezet worden. Wanneer de issues niet voldoen aan de tests is het de taak van de testers om een issue aan te maken met het specifieke probleem die de developers dan weer volgens deze manier van werken op zullen pakken.
+
+Wanneer de applicatie in de live omgeving staat wordt deze ook automatisch getest doormiddel van een lichtere versie van de automatische development tests. Alle automatische tests die gegevens aanpassen worden niet gedaan op de live omgeving.
