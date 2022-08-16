@@ -2,7 +2,7 @@
 (TODO: @CasperHooft, wil jij met hyperlinks en toevoegingen aan de onderstaande tekst regelen dat iemand die "erin wil duiken" op de juiste plekken terechtkomt?)
 
 Op dit moment wordt er systematisch getest op de volgende 3 manieren:
-1. Automatisch testen op HTML-niveau in Selenium.
+1. Automatisch testen op HTML-niveau met behulp van [RobotFramework](https://robotframework.org/#getting-started)en als library [Selenium](https://www.selenium.dev/).
 
    In elk scenario wikkelt Selenium een aantal transacties af om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, goed zowel als fout, door een complete log van elk scenario beschikbaar te stellen.
 2. Handmatig testen t.b.v. requirements
