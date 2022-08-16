@@ -1,6 +1,4 @@
 # Aanpak
-(TODO: @CasperHooft, wil jij met hyperlinks en toevoegingen aan de onderstaande tekst regelen dat iemand die "erin wil duiken" op de juiste plekken terechtkomt?)
-
 Op dit moment wordt er systematisch getest op de volgende 3 manieren:
 1. Automatisch testen op HTML-niveau met behulp van [RobotFramework](https://robotframework.org/#getting-started) met als library [Selenium](https://www.selenium.dev/).
 
