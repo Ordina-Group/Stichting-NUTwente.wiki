@@ -34,4 +34,5 @@ De testomgeving dient laatste controle voordat een issue live gaat. Alle issues 
 
 Testers zullen nadat de automatische tests gedaan zijn manueel per issue gaan testen aan de hand van de DoD van het betreffende issue. Hierbij controleren de testers of de applicatie werkt en of het geen dingen doet die het niet zou moeten doen. wanneer deze tests goed doorstaan zijn zullen de issue naar de live omgeving gezet worden. Wanneer de issues niet voldoen aan de tests is het de taak van de testers om een issue aan te maken met het specifieke probleem die de developers dan weer volgens deze manier van werken op zullen pakken.
 
+## Testen in de live omgeving
 Wanneer de applicatie in de live omgeving staat wordt deze ook automatisch getest doormiddel van een lichtere versie van de automatische development tests. Alle automatische tests die gegevens aanpassen worden niet gedaan op de live omgeving.
