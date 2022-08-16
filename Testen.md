@@ -2,7 +2,7 @@
 Op dit moment wordt er systematisch getest op de volgende 3 manieren:
 1. Automatisch testen op HTML-niveau wordt uitgevoerd met [Jenkins](https://www.jenkins.io/) De automatische tests zijn geschreven in de IDE [Pycharm](https://www.jetbrains.com/pycharm/) met behulp van [RobotFramework](https://robotframework.org/#getting-started) met als library [Selenium](https://www.selenium.dev/).
 
-   In elk scenario wikkelt Selenium een aantal transacties af om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, goed zowel als fout, door een complete log van elk scenario beschikbaar te stellen.
+   In elk scenario wikkelt Selenium een aantal transacties af om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, zowel goed als fout, door een complete log van elk scenario beschikbaar te stellen.
 2. Handmatig testen t.b.v. requirements
 
    Een Excel-sheet bevat alle situaties die manueel getest moeten worden op een manier dat het spreadsheet tevens als testlogboek te gebruiken is. Elke test is gelinkt aan de requirement die het test, zodat we bij fouten gemakkelijk kunnen opzoeken naar welke requirement we moeten kijken. Voor meer informatie over testing in de SDLC zie [SDLC](https://github.com/OrdinaNederland/Stichting-NUTwente/wiki/Software-Development-Life-Cycle)
