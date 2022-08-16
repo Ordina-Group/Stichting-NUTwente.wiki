@@ -4,7 +4,7 @@
 Op dit moment wordt er systematisch getest op de volgende 3 manieren:
 1. Automatisch testen op HTML-niveau in Selenium.
 
-   In elk scenario wikkelt Selenium een aantal transacties af in de testdatabase om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, goed zowel als fout, door een complete log van elk scenario beschikbaar te stellen.
+   In elk scenario wikkelt Selenium een aantal transacties af om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, goed zowel als fout, door een complete log van elk scenario beschikbaar te stellen.
 2. Handmatig testen t.b.v. requirements
 
    Een Excel-sheet bevat alle situaties die manueel getest moeten worden op een manier dat het spreadsheet tevens als testlogboek te gebruiken is. Elke test is gelinkt aan de requirement die het test, zodat we bij fouten gemakkelijk kunnen opzoeken naar welke requirement we moeten kijken.
