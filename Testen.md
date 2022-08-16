@@ -1,6 +1,6 @@
 # Aanpak
 Op dit moment wordt er systematisch getest op de volgende 3 manieren:
-1. Automatisch testen op HTML-niveau met behulp van [RobotFramework](https://robotframework.org/#getting-started) met als library [Selenium](https://www.selenium.dev/).
+1. Automatisch testen op HTML-niveau wordt uitgevoerd met [Jenkins](https://www.jenkins.io/) De automatische tests zijn geschreven in de IDE [Pycharm](https://www.jetbrains.com/pycharm/) met behulp van [RobotFramework](https://robotframework.org/#getting-started) met als library [Selenium](https://www.selenium.dev/).
 
    In elk scenario wikkelt Selenium een aantal transacties af om vast te stellen of het systeem zich gedraagt zoals verwacht. Selenium rapporteert elke afwikkeling, goed zowel als fout, door een complete log van elk scenario beschikbaar te stellen.
 2. Handmatig testen t.b.v. requirements
