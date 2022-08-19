@@ -4,22 +4,24 @@ Azure AD B2C maakt het mogelijk ook zelf een account aan te maken of met een acc
 
 ## Useful links
 
-Wat is Azure AD B2C?:
-https://docs.microsoft.com/nl-nl/azure/active-directory-b2c/overview
+**Wat is Azure AD B2C?**
+* https://docs.microsoft.com/nl-nl/azure/active-directory-b2c/overview
 
-Azure AD B2C Tenant aanmaken:
-https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-create-tenant
+**Azure AD B2C Tenant aanmaken**
+* https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-create-tenant
 
-Web Applicatie Registreren:
-https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-register-applications?tabs=app-reg-ga
+**Web Applicatie Registreren**
+* https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-register-applications?tabs=app-reg-ga
 
-Opzetten van Custom Policies:
-https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-create-user-flows?pivots=b2c-custom-policy
+**Opzetten van Custom Policies**
+* https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-create-user-flows?pivots=b2c-custom-policy
 
-AD B2C in ASP.NET web applicatie:
-https://docs.microsoft.com/en-us/aspnet/core/security/authentication/azure-ad-b2c?view=aspnetcore-6.0
+**AD B2C in ASP.NET web applicatie**
+* https://docs.microsoft.com/en-us/aspnet/core/security/authentication/azure-ad-b2c?view=aspnetcore-6.0
 
-
+**Azure Function for adding groups to token**
+* https://blog.redbaronofazure.com/?p=7751
+* https://github.com/cljung/B2C-AppRoles/tree/main/AzFunc
 
 
 
