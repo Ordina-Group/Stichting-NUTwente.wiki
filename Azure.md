@@ -17,8 +17,7 @@ The Azure Resource group contains the following resources:
 4. Klik nu de blauwe text in het scherm wat zegt: "Open B2C Tenant"
 5. Klik op users
 
-Als je de rechter van een user wil checken/ aanpassen moet je eerst de gebruiker selecteren en dan op group(s) klikken die je wil toevoegen of verijderen.
-
+Als je de rechten van een user wil checken/ aanpassen moet je eerst de gebruiker selecteren en dan op group(s) klikken die je wil toevoegen of verijderen.
 
 # Validatie van de Azure monitoring/logging werkt in de live omgeving
 
