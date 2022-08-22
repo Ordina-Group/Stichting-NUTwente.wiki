@@ -6,6 +6,7 @@ The Azure Resource group contains the following resources:
 * MySQL Dev server
 * MySQL Production server
 * ADB2C Tenant
+* ADB2Cdev Tenant 
 * App Service (website)
 * Azure Function (To add user groups to the login tokens)
 
