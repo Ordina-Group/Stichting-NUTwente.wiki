@@ -10,6 +10,16 @@ The Azure Resource group contains the following resources:
 * App Service (website)
 * Azure Function (To add user groups to the login tokens)
 
+# Hoe komen developers en/ of tester bij de users van de development omgeveving
+1. Login op de Ordina NV directory
+2. Kies bij resources voor Stichting nu-twente (resource group)
+3. Selecteer bij de opties nutwenteb2cdev.onmicrosoft.com
+4. Klik nu de blauwe text in het scherm wat zegt: "Open B2C Tenant"
+5. Klik op users
+
+Als je de rechter van een user wil checken/ aanpassen moet je eerst de gebruiker selecteren en dan op group(s) klikken die je wil toevoegen of verijderen.
+
+
 # Validatie van de Azure monitoring/logging werkt in de live omgeving
 
 ## Failed request
