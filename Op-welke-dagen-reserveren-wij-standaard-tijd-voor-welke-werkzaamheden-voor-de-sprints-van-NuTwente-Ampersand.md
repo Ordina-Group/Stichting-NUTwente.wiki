@@ -1,4 +1,4 @@
-| Tijd  | 1. Maandag         | 2. Dinsdag | 3. Woensdag | 4. Donderdag | 5. Vrijdag | 6. Maandag         | 7. Dinsdag                    | 8. Woensdag | 9. Donderdag    | 10. Vrijdag |
+| Starttijd | 1. Maandag         | 2. Dinsdag | 3. Woensdag | 4. Donderdag | 5. Vrijdag | 6. Maandag         | 7. Dinsdag                    | 8. Woensdag | 9. Donderdag    | 10. Vrijdag |
 |-------|--------------------|------------|-------------|--------------|------------|--------------------|-------------------------------|-------------|-----------------|-------------|
 | 9:00  | Zelfstudie         |            |             |              |            |                    |                               |             |                 | Zelfstudie  |
 | 11:30 | Wekelijkse meeting | Daily      | Daily       | Daily        | Daily      | Wekelijkse meeting | Daily                         | Daily       | Daily           | Zelfstudie  |
