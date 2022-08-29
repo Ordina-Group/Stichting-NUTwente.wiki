@@ -20,17 +20,26 @@ Het doel is om dit zo snel mogelijk overbodig te maken en hier een standup van t
 ## Daily standup
 
 Binnen een werkweek hebben we vier keer een daily standup.
-Deze vier standups zijn op dinsdag, woensdag, donderdag en vrijdag
+Deze vier standups zijn op dinsdag, woensdag, donderdag en vrijdag. 
+Deze is standard om 11:30.
 
 ## Meetings die we éénmaal per sprint hebben
 
-Sprint poker doen wij in de tweede week van de sprint op dinsdag
+Sprint poker doen wij in de tweede week van de sprint op dinsdag.
+Deze is standard op 13:00.
 
 Prioriteit toekennen wordt gedaan door de stakeholders op dinsdag of woensdag
 
-Afronden van de lopende sprint wordt gedaan in de tweede week van de sprint op donderdag
+Afronden van de lopende sprint wordt gedaan in de tweede week van de sprint op donderdag.
 
-De sprint planning meeting wordt gedaan in de tweede week van de sprint op donderdag
+De sprint revieuw wordt gedaan in de tweede week van de sprint op donderdag
+Deze is standaard om 13:00
+
+De sprint Retrospective meeting wordt gedaan in de tweede week van de sprint op donderdag.
+Deze is standaard om 14:00
+
+De sprint planning meeting wordt gedaan in de tweede week van de sprint op donderdag.
+Deze is standaard om 15:00.
 
 ## Zelfstudie
 Dit project is bedoeld ter ondersteuning van Young professionals.
