@@ -23,7 +23,8 @@ Afronden van de lopende sprint wordt gedaan in de tweede week van de sprint op d
 De sprint planning meeting wordt gedaan in de tweede week van de sprint op donderdag
 
 # Zelfstudie
-Dit project is bedoeld ter ondersteuning van Young professionals die een gedeelte van hun tijd verwacht worden om zelfstudie te doen.
+Dit project is bedoeld ter ondersteuning van Young professionals.
+Van Young professionals wordt verwacht dat ze tijd besteden aan zelfstudie.
 
 Om dit zo goed mogelijk te faciliteren hebben we hiervoor 16 uur per sprint voor ingepland.
 8 uur hiervan is vast ingepland op de tweede week van de sprint op vrijdag.
