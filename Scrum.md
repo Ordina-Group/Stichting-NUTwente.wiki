@@ -27,7 +27,7 @@ Deze is standard om 11:30.
 
 Sprint poker doen wij in de tweede week van de sprint op dinsdag.
 
-De sprint poker is standard op 13:00.
+De sprint poker is standard om 13:00.
 
 
 Prioriteit toekennen wordt gedaan door de stakeholders op dinsdag of woensdag
