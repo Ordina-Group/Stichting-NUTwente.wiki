@@ -26,20 +26,24 @@ Deze is standard om 11:30.
 ## Meetings die we éénmaal per sprint hebben
 
 Sprint poker doen wij in de tweede week van de sprint op dinsdag.
-Deze is standard op 13:00.
+
+De sprint poker is standard op 13:00.
 
 Prioriteit toekennen wordt gedaan door de stakeholders op dinsdag of woensdag
 
 Afronden van de lopende sprint wordt gedaan in de tweede week van de sprint op donderdag.
 
-De sprint revieuw wordt gedaan in de tweede week van de sprint op donderdag
-Deze is standaard om 13:00
+De sprint revieuw wordt gedaan in de tweede week van de sprint op donderdag.
 
-De sprint Retrospective meeting wordt gedaan in de tweede week van de sprint op donderdag.
-Deze is standaard om 14:00
+De sprint revieuw is standaard om 13:00
+
+De sprint retrospective meeting wordt gedaan in de tweede week van de sprint op donderdag.
+
+De sprint retrospective is standaard om 14:00
 
 De sprint planning meeting wordt gedaan in de tweede week van de sprint op donderdag.
-Deze is standaard om 15:00.
+
+De sprint planning is standaard om 15:00.
 
 ## Zelfstudie
 Dit project is bedoeld ter ondersteuning van Young professionals.
