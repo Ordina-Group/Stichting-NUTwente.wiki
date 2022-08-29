@@ -5,8 +5,8 @@
 | 9:00  | Zelfstudie        |       |       |       |       |                   |             |       |                 | Zelfstudie |
 | 11:30 | Wekelijks overleg | Daily | Daily | Daily | Daily | Wekelijks overleg | Daily       | Daily | Daily           | Zelfstudie |
 | 13:00 | Zelfstudie        |       |       |       |       |                   | Scrum Poker |       | Review          | Zelfstudie |
-| 14:00 |                   |       |       |       |       |                   |             |       | Retrospective   | Zelfstudie |
-| 15:00 |                   |       |       |       |       |                   |             |       | Sprint planning | Zelfstudie |
+| 14:00 |Zelfstudie         |       |       |       |       |                   |             |       | Retrospective   | Zelfstudie |
+| 15:00 |Zelfstudie         |       |       |       |       |                   |             |       | Sprint planning | Zelfstudie |
 
 ## Binnen dit project werken wij met Scrum evenementen op vaste dagen
 Deze meetings zijn zoveel mogelijk ingepland zodat medewerkers van dit project van te voren weten of ze kunnen of niet. Dit maakt tijd vrijhouden voor deze activiteiten ook makkelijker.
