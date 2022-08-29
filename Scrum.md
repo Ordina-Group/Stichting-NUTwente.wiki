@@ -21,7 +21,8 @@ Het doel is om dit zo snel mogelijk overbodig te maken en hier een standup van t
 
 Binnen een werkweek hebben we vier keer een daily standup.
 Deze vier standups zijn op dinsdag, woensdag, donderdag en vrijdag. 
-Deze is standard om 11:30.
+
+De daily standup is standard om 11:30.
 
 ## Meetings die we éénmaal per sprint hebben
 
