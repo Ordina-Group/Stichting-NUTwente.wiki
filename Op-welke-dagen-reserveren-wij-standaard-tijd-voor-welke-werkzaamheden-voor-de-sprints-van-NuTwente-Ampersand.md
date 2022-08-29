@@ -1,10 +1,10 @@
-| Begintijd | 1. Maandag         | 2. Dinsdag | 3. Woensdag | 4. Donderdag | 5. Vrijdag | 6. Maandag         | 7. Dinsdag                    | 8. Woensdag | 9. Donderdag    | 10. Vrijdag |
-|-------|--------------------|------------|-------------|--------------|------------|--------------------|-------------------------------|-------------|-----------------|-------------|
-| 9:00  | Zelfstudie         |            |             |              |            |                    |                               |             |                 | Zelfstudie  |
-| 11:30 | Wekelijkse meeting | Daily      | Daily       | Daily        | Daily      | Wekelijkse meeting | Daily                         | Daily       | Daily           | Zelfstudie  |
-| 13:00 |                    |            |             |              |            |                    | Scrum Poker (volgende sprint) |             | Review          | Zelfstudie  |
-|       |                    |            |             |              |            |                    |                               |             | Retrospective   | Zelfstudie  |
-|       |                    |            |             |              |            |                    |                               |             | Sprint planning | Zelfstudie  |
+|       | Maandag            | Dinsdag | Woensdag | Donderdag | Vrijdag | Maandag            | Dinsdag     | Woensdag | Donderdag       | Vrijdag    |
+|-------|--------------------|---------|----------|-----------|---------|--------------------|-------------|----------|-----------------|------------|
+| 9:00  | Zelfstudie         |         |          |           |         |                    |             |          |                 | Zelfstudie |
+| 11:30 | Wekelijkse meeting | Daily   | Daily    | Daily     | Daily   | Wekelijkse meeting | Daily       | Daily    | Daily           | Zelfstudie |
+| 13:00 |                    |         |          |           |         |                    | Scrum Poker |          | Review          | Zelfstudie |
+|       |                    |         |          |           |         |                    |             |          | Retrospective   | Zelfstudie |
+|       |                    |         |          |           |         |                    |             |          | Sprint planning | Zelfstudie |
 
 # Binnen dit project doen wij de Scrum meetings op vaste dagen
 Deze meetings zijn zoveel mogelijk ingepland zodat medewerkers van dit project van te voren weten of ze kunnen of niet. Dit maakt tijd vrijhouden voor deze activiteiten ook makkelijker.
