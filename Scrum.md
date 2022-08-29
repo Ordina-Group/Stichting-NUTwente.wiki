@@ -47,5 +47,5 @@ Van Young professionals wordt verwacht dat ze tijd besteden aan zelfstudie.
 
 Om dit zo goed mogelijk te faciliteren hebben we hiervoor 16 uur per sprint voor ingepland.
 8 uur hiervan is vast ingepland op de tweede week van de sprint op vrijdag.
-De andere 8 uur hiervan is los in te plannen door de deelnemers aan dit project in de eerste week in 2 blokken van 2 uur.
+De andere 8 uur hiervan is los in te plannen door de deelnemers aan dit project in de eerste week in 2 blokken van 4 uur.
 Deze 2 blokken van 4 uur mogen op dezelfde dag vallen.
