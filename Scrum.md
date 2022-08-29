@@ -9,7 +9,8 @@
 | 15:00 |Zelfstudie         |       |       |       |       |                   |             |       | Sprint planning | Zelfstudie |
 
 ## Binnen dit project werken wij met Scrum evenementen op vaste dagen
-Deze meetings zijn zoveel mogelijk ingepland zodat medewerkers van dit project van te voren weten of ze kunnen of niet. Dit maakt tijd vrijhouden voor deze activiteiten ook makkelijker.
+Deze meetings zijn zoveel mogelijk ingepland zodat medewerkers van dit project van te voren weten of ze kunnen of niet. 
+Dit maakt tijd vrijhouden voor deze activiteiten ook makkelijker.
 
 ## Wekelijkse meetings
 
