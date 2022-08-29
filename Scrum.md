@@ -4,7 +4,7 @@
 |-------|-------------------|-------|-------|-------|-------|-------------------|-------------|-------|-----------------|------------|
 | 9:00  | Zelfstudie        |       |       |       |       |                   |             |       |                 | Zelfstudie |
 | 11:30 | Wekelijks overleg | Daily | Daily | Daily | Daily | Wekelijks overleg | Daily       | Daily | Daily           | Zelfstudie |
-| 13:00 |                   |       |       |       |       |                   | Scrum Poker |       | Review          | Zelfstudie |
+| 13:00 | Zelfstudie        |       |       |       |       |                   | Scrum Poker |       | Review          | Zelfstudie |
 |       |                   |       |       |       |       |                   |             |       | Retrospective   | Zelfstudie |
 |       |                   |       |       |       |       |                   |             |       | Sprint planning | Zelfstudie |
 
