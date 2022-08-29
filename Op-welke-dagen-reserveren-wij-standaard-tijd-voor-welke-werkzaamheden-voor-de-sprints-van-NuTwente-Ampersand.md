@@ -1,6 +1,7 @@
 # Binnen dit project doen wij de Scrum meetings op vaste dagen
+Deze meetings zijn zoveel mogelijk ingepland zodat medewerkers van dit project van te voren weten of ze kunnen of niet. Dit maakt tijd vrijhouden voor deze activiteiten ook makkelijker.
 
-## Wekelijkse meetings
+# Wekelijkse meetings
 
 Binnen een werkweek hebben we één keer een wekelijks overleg.
 Dit wekelijkse overleg is ter ondersteuning in de overgang van dit project naar de Scrum methode.
