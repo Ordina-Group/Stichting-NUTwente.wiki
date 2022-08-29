@@ -6,6 +6,8 @@ Binnen een werkweek hebben we één keer een wekelijks overleg.
 Dit wekelijkse overleg is ter ondersteuning in de overgang van dit project naar de Scrum methode.
 Het doel is om dit zo snel mogelijk overbodig te maken en hier een standup van te maken.
 
+# Daily standup
+
 Binnen een werkweek hebben we vier keer een daily standup.
 Deze vier standups zijn op dinsdag, woensdag, donderdag en vrijdag
 
