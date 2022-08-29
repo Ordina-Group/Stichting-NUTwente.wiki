@@ -37,9 +37,9 @@ Prioriteit toekennen wordt gedaan door de stakeholders op dinsdag of woensdag
 
 Afronden van de lopende sprint wordt gedaan in de tweede week van de sprint op donderdag.
 
-De sprint revieuw wordt gedaan in de tweede week van de sprint op donderdag.
+De sprint review wordt gedaan in de tweede week van de sprint op donderdag.
 
-De sprint revieuw is standaard om 13:00
+De sprint review is standaard om 13:00
 
 
 De sprint retrospective meeting wordt gedaan in de tweede week van de sprint op donderdag.
