@@ -21,6 +21,3 @@ Prioriteit toekennen wordt gedaan door de stakeholders op dinsdag of woensdag
 Afronden van de lopende sprint wordt gedaan in de tweede week van de sprint op donderdag
 
 De sprint planning meeting wordt gedaan in de tweede week van de sprint op donderdag
-
-Zelfstudie staat gepland voor 16 uur per sprint (8 uur per week) 
-Hiervan wordt 1 dag gedaan in de tweede week van de sprint op vrijdag
