@@ -21,8 +21,8 @@
     * [[Hoe rol je de Azure database terug|Hoe rol je de Azure database terug]]
 3. [[Logging|Logging]]
 ## Voortbrengingsproces
+1. [[Scrum|Scrum]]
 1. [[Github Inrichting|GitHub]]
-2. [[Software Development Life Cycle|Software Development Life Cycle]]
-3. [[Code Conventies|Code-Conventies]]
-4. [[Testen|Testen]]
-5. [[Deployment|Deployment]]
+1. [[Software Development Life Cycle|Software Development Life Cycle]]
+1. [[Code Conventies|Code-Conventies]]
+1. [[Testen|Testen]]
