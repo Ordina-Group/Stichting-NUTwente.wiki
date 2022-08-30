@@ -2,3 +2,5 @@ wanneer er besloten is om voor een functie unit tests te schrijven zal het toege
 
 * Naam van de functie
 * Locatie van de functie
+* Waarvoor wordt de functie gebruikt
+* Wat moet getest worden
