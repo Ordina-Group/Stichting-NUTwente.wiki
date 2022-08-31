@@ -23,5 +23,11 @@ Azure AD B2C maakt het mogelijk ook zelf een account aan te maken of met een acc
 * https://blog.redbaronofazure.com/?p=7751
 * https://github.com/cljung/B2C-AppRoles/tree/main/AzFunc
 
+## Updating Client Secret
+The Client secret has to be updated in the following places:
+* Appsettings.Json
+* Azure AD B2C (Dev) > Identity Experience Framework > Policy keys > B2C_1A_MSASecret
+* Azure AD B2C (Dev) > Identity Providers > Microsoft Account
+* Azure Function APP (Dev) > Configuration > B2C_22eda50f-ec98-45d3-b689-282277d4f1f0_ClientSecret
 
 
