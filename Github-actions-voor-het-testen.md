@@ -26,9 +26,18 @@ Stap 1: Ga naar Github actions (https://github.com/OrdinaNederland/Stichting-NUT
 Stap 2: Ga naar robot framework tests
 ![image](https://user-images.githubusercontent.com/107199015/187933013-65c2d2f1-820f-45be-be4f-43c6cc73e927.png)
 
-Stap 3:
+Stap 3: Selecteer de test waarvan je de resultaten in wil zien
+![Selecteer een robotframework test](https://user-images.githubusercontent.com/107199015/187934351-72fdc6cd-3f04-4e32-b306-61409e0833f1.png)
 
-Stap 4:
+Stap 4: Scroll naar beneden voor globale resultaten
+Hier kun je zien welke tests goed/ fout zijn gegaan.
 
-Stap 5:
+Als je meer in depth informatie wil over tests ga dan naar stap 5.
+![Scroll naar beneden voor globale resultaten](https://user-images.githubusercontent.com/107199015/187936174-1e158a7f-0fab-416e-964c-cbbe474942f3.png)
+
+
+Stap 5: Voor meer in depth informatie klik op results.
+Dit download een map genaamd results.
+![image](https://user-images.githubusercontent.com/107199015/187937482-881da212-88f7-4761-a790-0fd783ff76e9.png)
+
 
