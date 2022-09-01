@@ -23,5 +23,11 @@ Dit zorgt ervoor dat als de tests worden aangepast op een branch ook meteen de n
 Stap 1: Ga naar Github actions:
 ![GithubActions knop](https://user-images.githubusercontent.com/107199015/187918716-b1f4a49e-7277-4967-bbb0-5e9b71645ed5.png)
 
-Stap2:
+Stap 2:
+
+Stap 3:
+
+Stap 4:
+
+Stap 5:
 
