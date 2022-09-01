@@ -1,0 +1,1 @@
+1. wanneer een AzureAD aangevraagd wordt via GetUserByAADID dan wordt deze 2x achter elkaar aangevraagd
