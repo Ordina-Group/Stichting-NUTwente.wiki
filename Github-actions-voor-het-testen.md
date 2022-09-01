@@ -15,7 +15,7 @@ Stap 3: Klik op run workflow
 ![RobotFramework run tests knop](https://user-images.githubusercontent.com/107199015/187925481-6ffbcc1f-d4ef-4fde-9c7d-55c732b2f30c.png)
 
 Stap 4: Selecteer de branch die je wil testen klik daarna op run workflow.
-Let op bij het testen van een branch worden ook de tests gebruikt die op deze branch staan.
+**Let op** bij het testen van een branch worden ook de tests gebruikt die op deze branch staan.
 Dit zorgt ervoor dat als de tests worden aangepast op een branch ook meteen de nieuwste tests gedraaid worden via Github actions
 ![Use workflow](https://user-images.githubusercontent.com/107199015/187929428-e3b2f26b-f9d2-46f9-958d-2227986f89b6.png)
 
