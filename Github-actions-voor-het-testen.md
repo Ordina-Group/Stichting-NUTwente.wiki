@@ -8,7 +8,17 @@ Als er een onderdeel van de pull request test faalt wordt deze niet geaccepteerd
 Stap 1: Ga naar Github actions:
 ![GithubActions knop](https://user-images.githubusercontent.com/107199015/187918703-ff4ef687-1082-4db3-96e5-8c729d89c50c.png)
 
-Stap2:
+Stap2: Ga naar robot framework tests
+![RobotFramework tests knop](https://user-images.githubusercontent.com/107199015/187925448-bc9c3229-8f75-47c7-8239-28373c3b212c.png)
+
+Stap3: Klik op run workflow
+![RobotFramework run tests knop](https://user-images.githubusercontent.com/107199015/187925481-6ffbcc1f-d4ef-4fde-9c7d-55c732b2f30c.png)
+
+Stap4: Selecteer de branch die je wil testen klik daarna op run workflow.
+Let op bij het testen van een branch worden ook de tests gebruikt die op deze branch staan.
+Dit zorgt ervoor dat als de tests worden aangepast op een branch ook meteen de nieuwste tests gedraaid worden via Github actions
+![Use workflow](https://user-images.githubusercontent.com/107199015/187929428-e3b2f26b-f9d2-46f9-958d-2227986f89b6.png)
+
 
 
 # Stap voor stap hoe de uitkomsten van de automatische tests ingezien kunnen worden
