@@ -32,12 +32,21 @@ Stap 3: Selecteer de test waarvan je de resultaten in wil zien
 Stap 4: Scroll naar beneden voor globale resultaten
 Hier kun je zien welke tests goed/ fout zijn gegaan.
 
-Als je meer in depth informatie wil over tests ga dan naar stap 5.
+Als je meer in depth informatie wil over tests ga dan verder naar stap 5.
 ![Scroll naar beneden voor globale resultaten](https://user-images.githubusercontent.com/107199015/187936174-1e158a7f-0fab-416e-964c-cbbe474942f3.png)
 
 
 Stap 5: Voor meer in depth informatie klik op results.
 Dit download een map genaamd results.
-![image](https://user-images.githubusercontent.com/107199015/187937482-881da212-88f7-4761-a790-0fd783ff76e9.png)
+![klik op results](https://user-images.githubusercontent.com/107199015/187937636-a9d608bc-c14b-4a18-aa8c-a7f7146263d8.png)
 
+Stap 6: In de map results staan de files log en report
+Deze files bevatten de in depth informatie van de testing
+![Log en report](https://user-images.githubusercontent.com/107199015/187938680-4c3399c9-234d-4bd9-bf70-bd7467b02829.png)
+
+Example opened log file
+![image](https://user-images.githubusercontent.com/107199015/187938916-f91be0a4-f89f-448a-a40f-80b369602202.png)
+
+Example opened report file
+![image](https://user-images.githubusercontent.com/107199015/187939134-769fcfbc-f4d5-418a-a5af-ace2e567b369.png)
 
