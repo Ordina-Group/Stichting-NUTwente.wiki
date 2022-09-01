@@ -5,7 +5,7 @@ Github actions test automatisch elke pull request die gedaan wordt richting de d
 Als er een onderdeel van de pull request test faalt wordt deze niet geaccepteerd naar de development branch.
 
 # Stap voor stap uitlegt hoe een test aangezet kan worden
-Stap 1: Ga naar Github actions:
+Stap 1: Ga naar Github actions (https://github.com/OrdinaNederland/Stichting-NUTwente/actions)
 ![GithubActions knop](https://user-images.githubusercontent.com/107199015/187918703-ff4ef687-1082-4db3-96e5-8c729d89c50c.png)
 
 Stap 2: Ga naar robot framework tests
@@ -20,10 +20,11 @@ Dit zorgt ervoor dat als de tests worden aangepast op een branch ook meteen de n
 ![Use workflow](https://user-images.githubusercontent.com/107199015/187929428-e3b2f26b-f9d2-46f9-958d-2227986f89b6.png)
 
 # Stap voor stap hoe de uitkomsten van de automatische tests ingezien kunnen worden
-Stap 1: Ga naar Github actions:
+Stap 1: Ga naar Github actions (https://github.com/OrdinaNederland/Stichting-NUTwente/actions)
 ![GithubActions knop](https://user-images.githubusercontent.com/107199015/187918716-b1f4a49e-7277-4967-bbb0-5e9b71645ed5.png)
 
-Stap 2:
+Stap 2: Ga naar robot framework tests
+![image](https://user-images.githubusercontent.com/107199015/187933013-65c2d2f1-820f-45be-be4f-43c6cc73e927.png)
 
 Stap 3:
 
