@@ -3,5 +3,12 @@ Fuctions to convert to UnitTests:
 * GetUserByAADID
 * GetUsersFromClaimsPrinciple
 * GetPlaatsingTag
+* GetGastgezin
 * GetAllGastgezinnen
 * FillBaseModel
+
+* BeschikBeschikbareGastgezinnen
+* AlleGastgezinnen
+* AddPlaatsing
+* UpdatePlaatsing
+* GetPlaatsingen
