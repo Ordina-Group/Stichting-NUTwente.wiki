@@ -1,4 +1,4 @@
-# Fuctions to convert to UnitTests:
+# Fuctions to convert to UnitTests
 ## Functies die het vaakst gebruikt zijn binnen de code
 * CheckIfUserExists
 
