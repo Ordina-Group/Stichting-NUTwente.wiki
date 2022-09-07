@@ -36,8 +36,6 @@
 
 -> wat ik wel zie is dat hier op een rol een besluit wordt gemaakt. Dit kan worden opegenomen worden in een automated test als een test case.
 
-
-------------------------------
 ## Functies die het vaakst gebruikt worden door de gebruikers
 * BeschikBeschikbareGastgezinnen
 
