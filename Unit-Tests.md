@@ -1,7 +1,7 @@
 Fuctions to convert to UnitTests:
 * CheckIfUserExists
 * GetUserByAADID
-* GetUsersFromClaimsPrinciple
+* getUserFromClaimsPrincipal
 * GetPlaatsingTag
 * GetGastgezin
 * GetAllGastgezinnen
