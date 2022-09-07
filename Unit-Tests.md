@@ -39,26 +39,20 @@
 ## Functies die het vaakst gebruikt worden door de gebruikers
 * BeschikBeschikbareGastgezinnen
 
-->
+-> Er zou een test kunnen komen op API niveau die deze speciafieke functie aanroept dan iets in de database opvraagt/ verandert en dat dit dan gecheckt wordt. Dit is echter wel een complexe test en deze test moet NOOIT op de live omgeving worden uitgevoerd!
 
-->
 * AlleGastgezinnen
 
-->
+-> Dit is dit een backend functie. Ik raad unit tests aan
 
-->
 * AddPlaatsing
 
-->
+-> Dit is dit een backend functie. Ik raad unit tests aan
 
-->
 * UpdatePlaatsing
 
-->
+-> Dit is dit een backend functie. Ik raad unit tests aan
 
-->
 * GetPlaatsingen
 
-->
-
-->
+-> Dit is dit een backend functie. Ik raad unit tests aan
