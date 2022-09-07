@@ -60,3 +60,15 @@ de workflow is alsvolgt:
 * Indien deze is goedgekeurd vind er een merge plaats en zal er een merge request komen naar main
 * Dit merge request wordt alleen goedgekeurd wanneer de tester acht dat de DoD van het issue verbonden aan de merge is voldaan
 
+## Branch Naming
+
+de naming conventies die wij hier hanteren is als volgt
+
+typeOfIssue/IssueExplination/IssueNumber
+bijv: Feature/AddingUserDelete/#432
+
+de type issues die wij hanteren zijn:
+* Feature ---- een nieuwe functionaliteit wordt toegevoegd
+* Fix ---- een oplossing voor iets wat kort geleden naar development is gepushed/een hotfix voor main
+* Bug ---- wanneer een bug opgelost wordt
+* Update ---- wanneer een bestaande functionaliteit aangepast moet worden om de wensen van de klant te kunnen waarborgen
