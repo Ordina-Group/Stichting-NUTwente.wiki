@@ -1,6 +1,7 @@
 Fuctions to convert to UnitTests:
 * CheckIfUserExists
 -> Kan niet makkelijk getest worden via front end testing, ik raad unit tests aan
+
 -> Als we de validatie omgooien naar een cookie systeem kunnen we API testing proberen met bijvoorbeeld Jmeter
 
 * GetUserByAADID
@@ -8,15 +9,25 @@ Fuctions to convert to UnitTests:
 
 * getUserFromClaimsPrincipal
 -> hier wordt de huidig Gegeven Azure-ID vergeleken met de geregistreerde Azure ID
+
 -> Als je bij deze data kan komen met een http request zou je dit kunnen testen met API tests (Jmeter)
+
 -> Als dat niet mogelijk is valt dit niet tot zeer moeilijk te testen vanaf de frontend
 
 * GetPlaatsingTag
-
+-> Kan niet makkelijk getest worden via front end testing, ik raad unit tests aan
 
 * GetGastgezin
+-> Dit is dit een kleine backend functie. Ik raad unit tests zeer aan sinds deze op super veel plekken wordt gebruikt
+
 * GetAllGastgezinnen
+-> Dit is dit een backend functie. Ik raad unit tests aan
+
 * FillBaseModel
+-> Ik snap deze functie niet maar het ziet er niet uit dat ik deze kan benaderen vanaf de front end.
+
+-> wat ik wel zie is dat hier op een rol een besluit wordt gemaakt. Dit kan worden opegenomen worden in een automated test als een test case.
+
 
 ------------------------------
 
