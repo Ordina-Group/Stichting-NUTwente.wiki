@@ -1,4 +1,5 @@
-Fuctions to convert to UnitTests:
+# Fuctions to convert to UnitTests:
+## Functies die het vaakst gebruikt zijn binnen de code
 * CheckIfUserExists
 
 -> Kan niet makkelijk getest worden via front end testing, ik raad unit tests aan
@@ -37,7 +38,7 @@ Fuctions to convert to UnitTests:
 
 
 ------------------------------
-
+## Functies die het vaakst gebruikt worden door de gebruikers
 * BeschikBeschikbareGastgezinnen
 
 ->
