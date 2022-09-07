@@ -42,3 +42,21 @@ Wanneer deze tests goed doorstaan zijn zullen de issue naar de live omgeving gez
 
 ## Testen in de live omgeving
 Wanneer de applicatie in de live omgeving staat wordt deze ook automatisch getest doormiddel van een lichtere versie van de automatische development tests. Alle automatische tests die gegevens aanpassen worden niet gedaan op de live omgeving.
+
+
+## Gitflow
+
+Onze Gitflow bestaat uit 2 main branches en verschillende test branches.
+Onze Mainbranches zijn:
+* Development
+* Main
+
+Hierbij dient de main branch als de live versie voor de klant en de Development branch als de productie omgeving, test omgeving en de live variant van de test omgeving
+
+de workflow is alsvolgt:
+* Er wordt een branch aangemaakt aan de hand van de development branch
+* Deze branch krijgt een vooraf bepaalde naam *staat onderaan dit document*
+* Wanneer de branch gemerged wordt komt er een pull request van deze branch naar Development
+* Indien deze is goedgekeurd vind er een merge plaats en zal er een merge request komen naar main
+* Dit merge request wordt alleen goedgekeurd wanneer de tester acht dat de DoD van het issue verbonden aan de merge is voldaan
+
