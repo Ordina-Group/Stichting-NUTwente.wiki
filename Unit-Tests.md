@@ -32,7 +32,27 @@ Fuctions to convert to UnitTests:
 ------------------------------
 
 * BeschikBeschikbareGastgezinnen
+
+->
+
+->
 * AlleGastgezinnen
+
+->
+
+->
 * AddPlaatsing
+
+->
+
+->
 * UpdatePlaatsing
+
+->
+
+->
 * GetPlaatsingen
+
+->
+
+->
