@@ -60,8 +60,7 @@ De workflow:
 * Wanneer een medewerker de branch wil mergen wordt er een pull request aangemaakt van de developer zijn branch naar de Development branch
 * Voordat de pull request doorgaat wordt deze gechekt doormiddel van automatische tests, daarna wordt een peer revieuw request geopend naar collega's
 * Wanneer de branch van de developer goedgekeurd wordt door zowel de automatische tests als een peer revieuw wordt deze gemerged met development
-* Wanneer de developer zijn branch is goedgekeurd door middel van manuele testing gedaan op de development branch zal deze gemerged worden naar main
-* De merge request wordt alleen goedgekeurd wanneer de tester acht dat de DoD van het issue verbonden aan de merge is voldaan zonder nieuwe issues te veroorzaken
+* Wanneer de developer zijn branch is goedgekeurd door middel van manuele testing gedaan op de development branch zal deze gemerged worden naar main. Hierbij wordt niet alleen gekeken of er voldaan is aan de DoD maar ook of er geen negatieve bijwerkingen zijn ontstaan
 
 ## Branch Naming
 
