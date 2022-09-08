@@ -46,19 +46,22 @@ Wanneer de applicatie in de live omgeving staat wordt deze ook automatisch getes
 
 ## Gitflow
 
-Onze Gitflow bestaat uit 2 main branches en verschillende test branches.
-Onze Mainbranches zijn:
+De Gitflow bestaat uit 2 main branches en meerdere test branches.
+De mainbranches zijn:
 * Development
 * Main
 
-Hierbij dient de main branch als de live versie voor de klant en de Development branch als de productie omgeving, test omgeving en de live variant van de test omgeving
+De main branch is de live versie voor de klant.
+De Development branch dient als is de productie omgeving en test omgeving.
 
-de workflow is alsvolgt:
-* Er wordt een branch aangemaakt aan de hand van de development branch
-* Deze branch krijgt een vooraf bepaalde naam *staat onderaan dit document*
-* Wanneer de branch gemerged wordt komt er een pull request van deze branch naar Development
-* Indien deze is goedgekeurd vind er een merge plaats en zal er een merge request komen naar main
-* Dit merge request wordt alleen goedgekeurd wanneer de tester acht dat de DoD van het issue verbonden aan de merge is voldaan
+De workflow:
+* Voor nieuwe issues wordt er een branch aangemaakt met als basis de development branch.
+* Deze nieuwe branch krijgt een vooraf bepaalde naam *Hierbij worden de standaarden gebruikt uitgelegd bij Branch naming*
+* Wanneer een medewerker de branch wil mergen wordt er een pull request aangemaakt van de developer zijn branch naar de Development branch
+* Voordat de pull request doorgaat wordt deze gechekt doormiddel van automatische tests, daarna wordt een peer revieuw request geopend naar collega's
+* Wanneer de branch van de developer goedgekeurd wordt door zowel de automatische tests als een peer revieuw wordt deze gemerged met development
+* Wanneer de developer zijn branch is goedgekeurd door middel van manuele testing gedaan op de development branch zal deze gemerged worden naar main
+* De merge request wordt alleen goedgekeurd wanneer de tester acht dat de DoD van het issue verbonden aan de merge is voldaan zonder nieuwe issues te veroorzaken
 
 ## Branch Naming
 
