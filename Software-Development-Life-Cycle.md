@@ -64,7 +64,7 @@ De workflow:
 
 ## Branch Naming
 
-de naming conventies die wij hier hanteren is als volgt
+De naming conventies die wij hier hanteren is als volgt:
 
 typeOfIssue/IssueExplination/IssueNumber
 bijv: Feature/AddingUserDelete/#432
