@@ -12,5 +12,8 @@ Om een rol toe te voegen aan een account binnen de ontwikkelomgeving is toegang 
 
 Daarnaast kan het voorkomen dat toegang tot de productie AADB2C tenant nodig is. Dit is: _nutwenteb2c.onmicrosoft.com_
 
+### Project A & NUT-Vluchtelingen opensource
+voor dit project zullen de leden ook toegang moeten krijgen tot de Teams omgeving van het A-Team
+
 
 
