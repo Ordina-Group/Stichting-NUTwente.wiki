@@ -26,3 +26,4 @@
 1. [[Software Development Life Cycle|Software Development Life Cycle]]
 1. [[Code Conventies|Code-Conventies]]
 1. [[Testen|Testen]]
+1. [[Lokale ontwikkelomgeving opstarten|Lokale ontwikkelomgeving opstarten]]
